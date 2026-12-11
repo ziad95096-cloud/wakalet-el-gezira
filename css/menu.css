@@ -1,0 +1,129 @@
+/* ============================================================
+   وكالة الجزيرة — المنيو
+   كل قسم شكله مختلف: صفوف بأربع خانات، بانل، كروت بصور،
+   صفوف بسعر في بلوك، أعمدة مختصرة، وسكرول أفقي للعروض.
+   ============================================================ */
+
+.menu-body{padding-block:clamp(20px,3vw,34px) 0}
+.msec{padding-block:clamp(34px,5vw,64px);border-top:1px solid var(--line-2)}
+.msec:first-child{border-top:0}
+
+.msec-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-bottom:clamp(16px,2.4vw,28px)}
+.msec-no{font-family:var(--font-disp);font-size:var(--fs-14);color:var(--accent);letter-spacing:.08em}
+.msec-title{font-family:var(--font-disp);font-weight:700;font-size:clamp(24px,4vw,34px);line-height:1.2}
+.msec-note{color:var(--ink-3);font-size:var(--fs-12);flex:1 1 240px}
+.msec-head-inline .msec-title{flex:0 0 auto}
+
+/* ---------- صفوف المشويات ---------- */
+.mrow-list{display:grid}
+.mrow{
+  display:grid;grid-template-columns:1fr;gap:10px;
+  padding-block:14px;border-bottom:1px solid var(--line-2);
+}
+.mrow:last-child{border-bottom:0}
+.item-name{font-size:var(--fs-15);font-weight:600;line-height:1.6}
+.item-name small{display:block;font-weight:400;color:var(--ink-3);font-size:var(--fs-12);margin-top:.1em}
+.chips-4 .chip{min-width:0;justify-content:space-between}
+
+/* ---------- السندوتشات: بانل ---------- */
+.msec-sand{background:var(--paper-2)}
+.panel{background:var(--paper-3);border:1px solid var(--line);padding:clamp(10px,2vw,22px)}
+.srow{
+  display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;
+  padding-block:11px;border-bottom:1px dotted var(--line);
+}
+.srow:last-child{border-bottom:0}
+.srow-name{font-size:var(--fs-14);font-weight:600}
+.srow-dots{border-bottom:1px dotted var(--line);height:1px}
+.srow .chips{grid-column:3}
+.srow .chip{min-width:0}
+
+/* ---------- الوجبات: كروت بصور ---------- */
+.msec-meal{background:var(--paper-3)}
+.dish-grid{display:grid;gap:clamp(12px,2vw,22px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.dish-card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
+.dish-img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.dish-body{padding:12px 12px 14px;display:grid;gap:10px}
+.dish-body .chip{min-width:0;width:100%}
+
+/* ---------- الصواني: صفوف بسعر في بلوك ---------- */
+.msec-tray{background:var(--ink);color:var(--paper)}
+.msec-tray .msec-title{color:var(--paper)}
+.msec-tray .msec-note{color:rgba(245,238,225,.62)}
+.msec-tray .msec-no{color:var(--saffron)}
+.trow-list{display:grid}
+.trow{
+  display:grid;grid-template-columns:auto 1fr;gap:12px 16px;align-items:center;
+  padding-block:18px;border-bottom:1px solid rgba(245,238,225,.16);
+}
+.trow:last-child{border-bottom:0}
+.tray-price{
+  display:grid;place-items:center;min-width:78px;min-height:66px;padding:6px;
+  background:var(--accent);color:#fff;
+  font-variant-numeric:tabular-nums;
+}
+.tray-price b{font-size:var(--fs-20);font-weight:600;line-height:1}
+.tray-price i{font-style:normal;font-size:var(--fs-11);opacity:.85}
+.tray-info{display:grid;gap:.2em}
+.tray-comps{font-size:var(--fs-12);color:rgba(245,238,225,.66);line-height:1.9}
+.trow .chips{grid-column:1 / -1;justify-self:start}
+.trow .chip{background:transparent;border-color:rgba(245,238,225,.4);color:var(--paper)}
+.trow .chip:hover{border-color:var(--paper);background:rgba(245,238,225,.08)}
+.trow .chip-v i,.trow .chip-l{color:rgba(245,238,225,.62)}
+.trow .chip.is-in{border-color:var(--saffron);background:rgba(245,238,225,.08)}
+.trow .chip.is-in .chip-v b{color:var(--saffron)}
+
+.msec-mas{background:var(--paper-2)}
+.trow-list-sm .trow{padding-block:14px}
+.trow-list-sm .trow .chips{grid-column:1 / -1}
+
+/* ---------- المحشي والشوربة: أعمدة مختصرة ---------- */
+.crow-list{display:grid;gap:0 40px}
+.crow{
+  display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;
+  padding-block:11px;border-bottom:1px dotted var(--line);
+}
+.crow-n{font-size:var(--fs-11);color:var(--ink-3);font-variant-numeric:tabular-nums;min-width:1.6em}
+.crow .chip{min-width:0}
+.msec-soup{padding-block:clamp(28px,4vw,48px)}
+.crow-list-narrow{max-width:560px}
+
+/* ---------- العروض: سكرول أفقي ---------- */
+.msec-offers{background:var(--paper-2);padding-bottom:clamp(30px,4vw,52px)}
+.offer-scroll{
+  display:flex;gap:14px;overflow-x:auto;padding:2px var(--pad) 20px;
+  scroll-snap-type:x mandatory;scrollbar-width:thin;
+}
+.offer-card{
+  flex:0 0 min(320px,80vw);scroll-snap-align:start;
+  background:var(--paper);border:1px solid var(--line);
+  padding:16px;display:grid;gap:10px;align-content:start;
+}
+.offer-top{display:grid;gap:10px}
+.offer-card .chip{justify-self:start;min-width:0}
+.offer-comps{font-size:var(--fs-12);color:var(--ink-3);line-height:1.95}
+
+@media(min-width:760px){
+  .mrow{grid-template-columns:1fr auto;align-items:center;padding-block:12px}
+  .mrow .chips-4{width:min(460px,52vw)}
+  .crow-list{grid-template-columns:1fr 1fr}
+  .dish-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .trow{grid-template-columns:auto 1fr auto}
+  .trow .chips{grid-column:auto}
+  .crow-list-narrow{grid-template-columns:1fr}
+}
+@media(min-width:980px){
+  .srow .chips{justify-content:flex-end}
+}
+
+/* الأقسام تحت شريط التصنيفات اللازق */
+.msec,.sec{scroll-margin-top:calc(var(--head-h) + 70px)}
+
+/* الموبايل: أربع خانات في صف واحد بتضيق، فبنعملهم ٢×٢ */
+@media(max-width:759px){
+  .chips-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mrow .chips-4 .chip{min-width:0}
+  .srow{grid-template-columns:1fr;gap:6px}
+  .srow-dots{display:none}
+  .srow .chips{grid-column:1}
+}
