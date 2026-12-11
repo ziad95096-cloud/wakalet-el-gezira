@@ -6,7 +6,7 @@
 .hero-in{display:grid;gap:clamp(26px,4vw,52px);align-items:center;grid-template-columns:1fr}
 .hero-copy{max-width:34rem}
 
-.hero-mark{width:72px;height:72px;margin-bottom:10px}
+.hero-mark-svg{width:72px;height:72px;margin-bottom:10px;display:block}
 .kicker{font-size:var(--fs-12);letter-spacing:.14em;color:var(--accent);margin-bottom:.35em}
 .hero-title{
   font-family:var(--font-disp);font-weight:700;
@@ -51,5 +51,49 @@
   .hero-media{order:2;padding:0 0 34px}
   .hero-chip{width:26%}
   .hero-chip-c{display:block;bottom:34%;inset-inline-start:-26px;transform:rotate(-1.5deg)}
-  .hero-mark{width:84px;height:84px}
+  .hero-mark-svg{width:84px;height:84px}
+}
+
+/* ---------- البادج في الهيرو: تنفس بطيء + غمزة وابتسامة مرة واحدة ---------- */
+body:not(.is-intro) .hero-mark-svg{animation:breathe 3s ease-in-out 3.6s infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.015)}}
+
+.hero-mark-svg .bd-portrait{clip-path:none;transform:none;opacity:1}
+.hero-mark-svg .bd-mk{opacity:1}
+.hero-mark-svg .bd-dot{transform:none}
+.hero-mark-svg .bd-ring path{stroke-dashoffset:0}
+.hero-mark-svg .bd-shine{opacity:0}
+.hero-mark-svg .bd-wink,.hero-mark-svg .bd-mouthwrap{opacity:0}
+.hero-mark-svg .bd-lid{transform-box:fill-box;transform-origin:50% 50%;transform:scaleY(0)}
+
+/* الغمزة: الجفن ينزل ١٤٠ms، يثبت ٩٠ms، ويفتح ٢٢٠ms */
+.hero-mark-svg.is-wink .bd-wink{animation:hwOn 140ms cubic-bezier(.4,0,.2,1) forwards,hwOff 220ms 230ms cubic-bezier(.2,.8,.2,1) forwards}
+.hero-mark-svg.is-wink .bd-lid{animation:hlidDown 140ms cubic-bezier(.4,0,.2,1) forwards,hlidUp 220ms 230ms cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes hwOn{from{opacity:0}to{opacity:1}}
+@keyframes hwOff{from{opacity:1}to{opacity:0}}
+@keyframes hlidDown{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes hlidUp{from{transform:scaleY(1)}to{transform:scaleY(0)}}
+
+/* الابتسامة: طرفي الفم ٣px لفوق، الخدود ١px، تثبت ٧٠٠ms، وترجع في ٥٠٠ms */
+.hero-mark-svg.is-wink .bd-mouthwrap{animation:hwOn 200ms cubic-bezier(.4,0,.2,1) forwards,hwOff 300ms 1450ms cubic-bezier(.4,0,.2,1) forwards}
+.hero-mark-svg.is-wink .bd-mouth{animation:smileUp 250ms cubic-bezier(.22,.8,.2,1) forwards,smileDown 500ms 950ms cubic-bezier(.4,0,.2,1) forwards}
+.hero-mark-svg.is-wink .bd-portrait{animation:cheeksUp 250ms cubic-bezier(.22,.8,.2,1) forwards,cheeksDown 500ms 950ms cubic-bezier(.4,0,.2,1) forwards}
+@keyframes smileUp{from{d:path("M54.7 66.3 Q59.8 67 64.7 66.3")}to{d:path("M54.7 63.4 Q59.7 67.4 64.7 63.4")}}
+@keyframes smileDown{from{d:path("M54.7 63.4 Q59.7 67.4 64.7 63.4")}to{d:path("M54.7 66.3 Q59.8 67 64.7 66.3")}}
+@keyframes cheeksUp{to{transform:translateY(-1px)}}
+@keyframes cheeksDown{from{transform:translateY(-1px)}to{transform:none}}
+
+/* ---------- الاسم يترسم: كل الاسم بيتكشف من اليمين للشمال، وخط رفيع بيمشي قبله ---------- */
+.hero-title.draw{position:relative;clip-path:inset(-12% 0 -12% 100%)}
+.draw-line{position:absolute;top:0;bottom:0;right:0;width:3px;opacity:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent,var(--accent),transparent)}
+body:not(.is-intro) .hero-title.draw{animation:titleWipe .95s cubic-bezier(.62,.02,.2,1) .1s forwards}
+body:not(.is-intro) .draw-line{animation:lineRun .95s cubic-bezier(.62,.02,.2,1) .1s forwards}
+@keyframes titleWipe{to{clip-path:inset(-12% 0 -12% 0)}}
+@keyframes lineRun{0%{opacity:0;right:0}12%{opacity:.85}88%{opacity:.85}100%{opacity:0;right:100%}}
+
+@media(prefers-reduced-motion:reduce){
+  body:not(.is-intro) .hero-mark-svg{animation:none}
+  .hero-title.draw{clip-path:none}
+  .draw-line{display:none}
 }

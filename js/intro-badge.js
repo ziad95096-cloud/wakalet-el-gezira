@@ -1,4 +1,4 @@
-/* مقدمة اللوجو: ١.٦ ثانية وبعدها الصفحة تدخل.
+/* مقدمة اللوجو: ٢.٨ ثانية وبعدها الصفحة تدخل، وبعدها الغمزة والابتسامة على بادج الهيرو.
    بتتخطى بأي لمسة أو زرار أو سكرول، وبتتشال خالص لو الجهاز طالب تقليل الحركة. */
 (function () {
   'use strict';
@@ -7,7 +7,8 @@
   var body = document.body;
   if (!intro) { body.classList.remove('is-intro'); return; }
 
-  var DURATION = 1600;
+  var DURATION = 2800;
+  var WINK_AT = 3400;
   var finished = false;
   var timer = null;
 
@@ -17,7 +18,7 @@
     clearTimeout(timer);
     intro.classList.add('is-out');
     body.classList.remove('is-intro');
-    setTimeout(function () { intro.style.display = 'none'; }, 420);
+    setTimeout(function () { intro.style.display = 'none'; }, 480);
   }
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -29,6 +30,12 @@
 
   intro.classList.add('run');
   timer = setTimeout(finish, DURATION);
+
+  /* الغمزة والابتسامة على بادج الهيرو، مرة واحدة في الصفحة، بعد ما المقدمة تخلص */
+  var heroBadge = document.querySelector('.hero-mark-svg');
+  setTimeout(function () {
+    if (heroBadge) heroBadge.classList.add('is-wink');
+  }, WINK_AT);
 
   ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (ev) {
     window.addEventListener(ev, finish, { once: true, passive: true });
