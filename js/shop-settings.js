@@ -29,11 +29,11 @@ window.SHOP = {
 window.WG = window.WG || {};
 
 /* صيغة السعر الوحيدة في الموقع: رقم + العملة، ومفيش أي مكان بيكتب سعر لوحده */
-window.WG.priceNum = function (n) {
+window.WG.money = function (n) {
   return (Math.round(n * 100) / 100).toLocaleString('en-US');
 };
 window.WG.price = function (n) {
-  return window.WG.priceNum(n) + ' ' + window.SHOP.currency;
+  return window.WG.money(n) + ' ' + window.SHOP.currency;
 };
 
 window.WG.esc = function (s) {

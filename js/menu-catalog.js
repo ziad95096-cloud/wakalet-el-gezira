@@ -29,7 +29,7 @@ window.WG = window.WG || {};
 
         /* الرقم الظاهر على الخانة بيتكتب من نفس دالة السعر، فمفيش صيغتين */
         var num = chip.querySelector('.chip-v b');
-        if (num) num.textContent = WG.priceNum(price);
+        if (num) num.textContent = WG.money(price);
 
         if (!chip.querySelector('.chip-n')) {
           var badge = document.createElement('span');
