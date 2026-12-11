@@ -41,7 +41,7 @@
 
 .cart-btn{
   position:relative;display:inline-flex;align-items:center;gap:.45em;
-  min-height:var(--tap);padding:.4em .8em;
+  min-height:var(--tap);min-width:var(--tap);padding:.4em .8em;
   background:none;border:1px solid var(--line);border-radius:2px;
   font-size:var(--fs-13);cursor:pointer;
   transition:border-color .2s var(--ease),background .2s var(--ease);
