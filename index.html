@@ -3,872 +3,706 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>وكالة الجزيرة | مشويات وأسماك - بنها</title>
-<meta name="description" content="وكالة الجزيرة - مشويات على الفحم وأسماك وأكل بلدي في بنها، الطريق السريع قبل الوحدة الصحية. توصيل مجاني. تليفون: 01067815873">
-<meta name="theme-color" content="#08080a">
+<title>وكالة الجزيرة — مشويات على الفحم وأسماك | بنها</title>
+<meta name="description" content="وكالة الجزيرة، بنها — الطريق السريع قبل الوحدة الصحية. مشويات على الفحم وأسماك وطواجن وصواني. توصيل مجاني. الطلب على 01067815873.">
+<meta name="theme-color" content="#f5eee1">
 <meta property="og:type" content="restaurant">
-<meta property="og:title" content="وكالة الجزيرة | مشويات وأسماك">
-<meta property="og:description" content="الأكل البلدي.. دايماً الاختيار الصح. مشويات على الفحم وأسماك وصواني — توصيل مجاني.">
-<meta property="og:image" content="assets/img/hero-1600.webp">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="وكالة الجزيرة — مشويات على الفحم وأسماك">
+<meta property="og:description" content="الأكل البلدي.. دايماً الاختيار الصح. منيو وأسعار، وتوصيل مجاني في بنها.">
+<meta property="og:image" content="assets/img/hero-1122.webp">
 <link rel="icon" href="assets/img/logo-180.png">
 <link rel="apple-touch-icon" href="assets/img/logo-180.png">
-<link rel="preload" href="assets/fonts/aref-700-ar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/amiri-700-ar.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/plex-400-ar.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/cart.css">
+<link rel="stylesheet" href="css/print.css" media="print">
 </head>
 <body>
 
 <a class="skip" href="#menu">تخطى للمنيو</a>
 
-<header class="head" id="head">
-  <div class="head-in">
-    <a class="brand" href="#top" aria-label="وكالة الجزيرة">
-      <img class="brand-mark" src="assets/img/logo.png" width="600" height="600" alt="">
-      <span class="brand-txt">
-        <strong>وكالة الجزيرة</strong>
-        <em>مشويات وأسماك</em>
-      </span>
+<!-- ============ الشريط العلوي: بيانات حقيقية بس ============ -->
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <p class="topbar-item">توصيل مجاني</p>
+    <p class="topbar-item topbar-addr">بنها — الطريق السريع، قبل الوحدة الصحية</p>
+    <p class="topbar-item topbar-tel">
+      <a href="tel:+201067815873" dir="ltr">01067815873</a>
+      <span aria-hidden="true">·</span>
+      <a href="tel:+201070299549" dir="ltr">01070299549</a>
+    </p>
+  </div>
+</div>
+
+<!-- ============ الهيدر ============ -->
+<header class="site-head" id="head">
+  <div class="wrap head-in">
+    <a class="wordmark" href="#top">
+      <span class="wordmark-ar">وكالة الجزيرة</span>
+      <span class="wordmark-sub">مشويات على الفحم وأسماك</span>
     </a>
-    <nav class="head-nav" aria-label="أقسام الصفحة">
-      <a href="#offers">العروض</a>
+
+    <nav class="site-nav" id="site-nav" aria-label="أقسام الصفحة">
       <a href="#menu">المنيو</a>
+      <a href="#offers">العروض</a>
       <a href="#photos">الصور</a>
-      <a href="#menu-print">المنيو الأصلي</a>
-      <a href="#contact">مكاننا</a>
+      <a href="#menu-print">المنيو المطبوع</a>
+      <a href="#visit">مكاننا</a>
     </nav>
-    <a class="btn btn-gold head-cta" href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">اطلب</a>
+
+    <div class="head-tools">
+      <button class="cart-btn" id="cart-open" type="button" aria-label="افتح السلة">
+        <svg class="cart-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h2.2l2.1 10.4a1.6 1.6 0 0 0 1.6 1.3h7.5a1.6 1.6 0 0 0 1.6-1.3L20.4 8H7"/><circle cx="10" cy="19.6" r="1.1"/><circle cx="17" cy="19.6" r="1.1"/></svg>
+        <span class="cart-txt">السلة</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">القائمة</button>
+    </div>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- ================= HERO ================= -->
-  <section class="hero">
-    <div class="hero-media">
+  <!-- ============ الهيرو: صورة واحدة مسيطرة ============ -->
+  <section class="hero" aria-label="مقدمة">
+    <figure class="hero-fig">
       <img src="assets/img/hero-1122.webp"
            srcset="assets/img/hero-800.webp 800w, assets/img/hero-1122.webp 1122w"
-           sizes="100vw" width="1122" height="1280"
+           sizes="100vw" width="1122" height="913"
            alt="صينية مشاوي على الفحم من وكالة الجزيرة" fetchpriority="high" decoding="async">
-    </div>
-    <span class="hero-frame" aria-hidden="true"></span>
-    <div class="hero-in">
-      <p class="hero-eyebrow">مشويات على الفحم <i>·</i> أسماك <i>·</i> أكل بلدي</p>
-      <h1>وكالة الجزيرة</h1>
+    </figure>
+    <div class="wrap hero-txt">
+      <p class="hero-eyebrow">منيو الوكالة · أسعار بالجنيه</p>
+      <h1 class="hero-title">وكالة الجزيرة</h1>
       <p class="hero-slogan">الأكل البلدي.. دايماً الاختيار الصح</p>
-      <p class="hero-meta">
-        <span>توصيل مجاني</span>
-        <span>بنها — الطريق السريع، قبل الوحدة الصحية</span>
+      <p class="hero-meta">مشويات على الفحم · أسماك · طواجن · محشي · صواني — وتوصيل مجاني في بنها</p>
+      <p class="hero-actions">
+        <a class="link-arrow" href="#menu">شوف المنيو والأسعار</a>
+        <a class="link-quiet" href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">اطلب على واتساب</a>
       </p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">اطلب على واتساب</a>
-        <a class="btn btn-ghost" href="tel:+201067815873">اتصل بينا</a>
-      </div>
     </div>
   </section>
 
-  <!-- ================= STRIP ================= -->
-  <div class="strip">
-    <ul>
-      <li>توصيل مجاني</li>
-      <li>مشويات على الفحم</li>
-      <li>أسماك</li>
-      <li>قسم شرقي</li>
-    </ul>
-  </div>
-
-  <!-- ================= OFFERS ================= -->
+  <!-- ============ العروض ============ -->
   <section class="sec" id="offers">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow">منيو الوكالة</p>
-        <h2>عروض الوكالة</h2>
-        <p class="lead">كل عرض بمكوناته وسعره، زي ما هو مكتوب في منيو الوكالة.</p>
+      <header class="sec-head">
+        <h2 class="sec-title">عروض الوكالة</h2>
+        <p class="sec-note">كل عرض بمكوناته وسعره زي ما هو مكتوب في المنيو.</p>
       </header>
+      <ul class="offer-list">
+      <li class="offer">
+        <div class="offer-head">
+          <h3>صينية الأكيل</h3>
+          <p class="price"><b>499</b><span>ج</span></p>
+        </div>
+        <p class="components">نص محاشي مشكل · نص فرخة شواية · حمامة محشية محمرة · قطعة بشاميل · ربع بطة ورق محمر · ممبار</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>صينية الليل وآخره</h3>
+          <p class="price"><b>349</b><span>ج</span></p>
+        </div>
+        <p class="components">نصف فرخة · ربع كفتة · تمن كباب · ممبار · دجواني (رز + سلطة + طحينة + عيش)</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>صينية الطواجن<small>ديناميت</small></h3>
+          <p class="price"><b>399</b><span>ج</span></p>
+        </div>
+        <p class="components">طاجن ورق عنب بالكوارع · طاجن عكاوي بالبصل · 2 فته بالخل والثوم · 2 شوربة كوارع</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>صينية الحرش</h3>
+          <p class="price"><b>349</b><span>ج</span></p>
+        </div>
+        <p class="components">ربع كبدة إسكندراني · ربع سجق شرقي · ربع ممبار · ربع لحمة راس · 2 شورية كوارع</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>صينية أسماك<small>نورماندي تو</small></h3>
+          <p class="price"><b>349</b><span>ج</span></p>
+        </div>
+        <p class="components">سمكة بلطي · سمكة ماكريل · سمكة مكرونة مقلب · شورية جمبري</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>عرض الفرخة الشواية</h3>
+          <p class="price"><b>199</b><span>ج</span></p>
+        </div>
+        <p class="components">فرخة شواية كاملة · رز · سلطة · طحينة · عيش</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>زريعة البحر</h3>
+          <p class="price"><b>149</b><span>ج</span></p>
+        </div>
+        <p class="components">جمبري · فليلة · كابوريا صوابع · شورية جمبري</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>عرض الفرافير<small>إستريس وبرجر</small></h3>
+          <p class="price"><b>149</b><span>ج</span></p>
+        </div>
+        <p class="components">إستريس · برجر</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>عرض التوفير</h3>
+          <p class="price"><b>349</b><span>ج</span></p>
+        </div>
+        <p class="components">كيلو كفتة بلدي</p>
+      </li>
+      <li class="offer">
+        <div class="offer-head">
+          <h3>رباعي المزاج<small>4 سندوتشات</small></h3>
+          <p class="price"><b>99</b><span>ج</span></p>
+        </div>
+        <p class="components">4 سندوتشات مشكل: مسقط وسمق وكبدة</p>
+      </li>
 
-      <div class="offers">
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>صينية الأكيل</h3>
-            <p class="price"><b>499</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>نص محاشي مشكل</li><li>نص فرخة شواية</li><li>حمامة محشية محمرة</li>
-            <li>قطعة بشاميل</li><li>ربع بطة ورق محمر</li><li>ممبار</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>صينية الليل وآخره</h3>
-            <p class="price"><b>349</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>نصف فرخة</li><li>ربع كفتة</li><li>تمن كباب</li><li>ممبار</li>
-            <li>دجواني (رز + سلطة + طحينة + عيش)</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>صينية الطواجن <small>ديناميت</small></h3>
-            <p class="price"><b>399</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>طاجن ورق عنب بالكوارع</li><li>طاجن عكاوي بالبصل</li>
-            <li>2 فته بالخل والثوم</li><li>2 شوربة كوارع</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>صينية الحرش</h3>
-            <p class="price"><b>349</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>ربع كبدة إسكندراني</li><li>ربع سجق شرقي</li><li>ربع ممبار</li>
-            <li>ربع لحمة راس</li><li>2 شورية كوارع</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>صينية أسماك <small>نورماندي تو</small></h3>
-            <p class="price"><b>349</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>سمكة بلطي</li><li>سمكة ماكريل</li><li>سمكة مكرونة مقلب</li><li>شورية جمبري</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>عرض الفرخة الشواية</h3>
-            <p class="price"><b>199</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>فرخة شواية كاملة</li><li>رز</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>زريعة البحر</h3>
-            <p class="price"><b>149</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>جمبري</li><li>فليلة</li><li>كابوريا صوابع</li><li>شورية جمبري</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>عرض الفرافير <small>إستريس وبرجر</small></h3>
-            <p class="price"><b>149</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>إستريس</li><li>برجر</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>عرض التوفير</h3>
-            <p class="price"><b>349</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>كيلو كفتة بلدي</li>
-          </ul>
-        </article>
-
-        <article class="offer reveal">
-          <div class="offer-head">
-            <h3>رباعي المزاج <small>4 سندوتشات</small></h3>
-            <p class="price"><b>99</b><span>ج</span></p>
-          </div>
-          <ul class="components">
-            <li>4 سندوتشات مشكل: مسقط وسمق وكبدة</li>
-          </ul>
-        </article>
-      </div>
+      </ul>
     </div>
   </section>
 
-  <!-- ================= MENU ================= -->
-  <section class="sec sec-alt" id="menu">
+  <!-- ============ المنيو ============ -->
+  <section class="sec sec-menu" id="menu">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow">الأسعار زي ما هي</p>
-        <h2>المنيو</h2>
-        <p class="lead">اختار القسم من اللي تحت. باقي الأقسام — القسم الشرقي، الطواجن، الأسماك، المكرونات — صورها كاملة في آخر الصفحة.</p>
+      <header class="sec-head">
+        <h2 class="sec-title">المنيو</h2>
+        <p class="sec-note">دوس على «+» عند أي صنف تحطه في السلة، وبعدها ابعت طلبك على واتساب.</p>
       </header>
 
-      <div class="tabs reveal" role="tablist" aria-label="أقسام المنيو">
-        <button class="chip is-on" role="tab" aria-selected="true" aria-controls="p-grill" id="t-grill">المشويات</button>
-        <button class="chip" role="tab" aria-selected="false" aria-controls="p-sand" id="t-sand">السندوتشات</button>
-        <button class="chip" role="tab" aria-selected="false" aria-controls="p-meal" id="t-meal">الوجبات</button>
-        <button class="chip" role="tab" aria-selected="false" aria-controls="p-tray" id="t-tray">صواني المشويات</button>
-        <button class="chip" role="tab" aria-selected="false" aria-controls="p-mas" id="t-mas">صواني المسلط</button>
-        <button class="chip" role="tab" aria-selected="false" aria-controls="p-extra" id="t-extra">الإضافات</button>
-        <button class="chip" role="tab" aria-selected="false" aria-controls="p-soup" id="t-soup">الشوربة</button>
-      </div>
-
-      <!-- المشويات -->
-      <div class="panel is-on" id="p-grill" role="tabpanel" aria-labelledby="t-grill">
-        <div class="mtable">
-          <div class="mrow">
-            <p class="mi-name">كفتة بلدي مشوية على الفحم</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>125</b></span><span><i>ثلث كيلو</i><b>165</b></span>
-              <span><i>نصف كيلو</i><b>250</b></span><span><i>كيلو</i><b>500</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">كفتة ضاني</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>175</b></span><span><i>ثلث كيلو</i><b>230</b></span>
-              <span><i>نصف كيلو</i><b>350</b></span><span><i>كيلو</i><b>700</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">كباب بتلو</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>200</b></span><span><i>ثلث كيلو</i><b>265</b></span>
-              <span><i>نصف كيلو</i><b>400</b></span><span><i>كيلو</i><b>800</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">كباب ضاني</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>250</b></span><span><i>ثلث كيلو</i><b>335</b></span>
-              <span><i>نصف كيلو</i><b>500</b></span><span><i>كيلو</i><b>1000</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">طرب</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>200</b></span><span><i>ثلث كيلو</i><b>265</b></span>
-              <span><i>نصف كيلو</i><b>400</b></span><span><i>كيلو</i><b>800</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">ريش ضاني</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>275</b></span><span><i>ثلث كيلو</i><b>370</b></span>
-              <span><i>نصف كيلو</i><b>550</b></span><span><i>كيلو</i><b>1100</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">فراخ مشوية على الفحم <small>شيش / مسحب</small></p>
-            <div class="mi-prices">
-              <span><i>ربع فرخة</i><b>75</b></span><span><i>نصف فرخة</i><b>150</b></span>
-              <span><i>فرخة كاملة</i><b>300</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">شيش طاووق مشوي على الفحم</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>150</b></span><span><i>ثلث كيلو</i><b>200</b></span>
-              <span><i>نصف كيلو</i><b>300</b></span><span><i>كيلو</i><b>600</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">ميكس مشاوي <small>فراخ / كفتة / كباب / طرب</small></p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>185</b></span><span><i>ثلث كيلو</i><b>250</b></span>
-              <span><i>نصف كيلو</i><b>375</b></span><span><i>كيلو</i><b>750</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">سجق بلدي مشوي على الفحم</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>125</b></span><span><i>ثلث كيلو</i><b>165</b></span>
-              <span><i>نصف كيلو</i><b>250</b></span><span><i>كيلو</i><b>500</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">حمام مشوي</p>
-            <div class="mi-prices">
-              <span><i>نصف كيلو</i><b>170</b></span>
-            </div>
-          </div>
+      <div class="menu-layout">
+        <nav class="menu-nav" aria-label="أقسام المنيو">
+          <a href="#m-grill">المشويات على الفحم</a>
+          <a href="#m-sand">سندوتشات المشاوي</a>
+          <a href="#m-meal">الوجبات</a>
+          <a href="#m-tray">صواني المشويات</a>
+          <a href="#m-mas">صواني المسلط</a>
+          <a href="#m-extra">المحشي والأرز</a>
+          <a href="#m-soup">الشوربة</a>
+        </nav>
+        <div class="menu-body">
+      <section class="menu-section" id="m-grill">
+        <h3 class="menu-h">المشويات على الفحم</h3>
+        <ul class="menu-list">
+        <li class="menu-item mrow">
+          <p class="mi-name">كفتة بلدي مشوية على الفحم</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>125</b></span><span><i>ثلث كيلو</i><b>165</b></span><span><i>نصف كيلو</i><b>250</b></span><span><i>كيلو</i><b>500</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">كفتة ضاني</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>175</b></span><span><i>ثلث كيلو</i><b>230</b></span><span><i>نصف كيلو</i><b>350</b></span><span><i>كيلو</i><b>700</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">كباب بتلو</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>200</b></span><span><i>ثلث كيلو</i><b>265</b></span><span><i>نصف كيلو</i><b>400</b></span><span><i>كيلو</i><b>800</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">كباب ضاني</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>250</b></span><span><i>ثلث كيلو</i><b>335</b></span><span><i>نصف كيلو</i><b>500</b></span><span><i>كيلو</i><b>1000</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">طرب</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>200</b></span><span><i>ثلث كيلو</i><b>265</b></span><span><i>نصف كيلو</i><b>400</b></span><span><i>كيلو</i><b>800</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">ريش ضاني</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>275</b></span><span><i>ثلث كيلو</i><b>370</b></span><span><i>نصف كيلو</i><b>550</b></span><span><i>كيلو</i><b>1100</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">فراخ مشوية على الفحم<small>شيش / مسحب</small></p>
+          <div class="mi-prices"><span><i>ربع فرخة</i><b>75</b></span><span><i>نصف فرخة</i><b>150</b></span><span><i>فرخة كاملة</i><b>300</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">شيش طاووق مشوي على الفحم</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>150</b></span><span><i>ثلث كيلو</i><b>200</b></span><span><i>نصف كيلو</i><b>300</b></span><span><i>كيلو</i><b>600</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">ميكس مشاوي<small>فراخ / كفتة / كباب / طرب</small></p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>185</b></span><span><i>ثلث كيلو</i><b>250</b></span><span><i>نصف كيلو</i><b>375</b></span><span><i>كيلو</i><b>750</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">سجق بلدي مشوي على الفحم</p>
+          <div class="mi-prices"><span><i>ربع كيلو</i><b>125</b></span><span><i>ثلث كيلو</i><b>165</b></span><span><i>نصف كيلو</i><b>250</b></span><span><i>كيلو</i><b>500</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">حمام مشوي</p>
+          <div class="mi-prices"><span><i>نصف كيلو</i><b>170</b></span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="menu-section" id="m-sand">
+        <h3 class="menu-h">سندوتشات المشاوي</h3>
+        <ul class="menu-list">
+        <li class="menu-item mrow">
+          <p class="mi-name">سندوتش كفتة</p>
+          <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">سندوتش كباب</p>
+          <div class="mi-prices"><span><i>صغير</i><b>80</b></span><span><i>وسط</i><b>100</b></span><span><i>كبير</i><b>120</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">سندوتش طرب</p>
+          <div class="mi-prices"><span><i>صغير</i><b>50</b></span><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>90</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">سندوتش شيش طاووق</p>
+          <div class="mi-prices"><span><i>صغير</i><b>40</b></span><span><i>وسط</i><b>60</b></span><span><i>كبير</i><b>80</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">سندوتش حواوشي على الفحم</p>
+          <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">سندوتش حواوشي إسكندراني</p>
+          <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">سندوتش حواوشي قورمة</p>
+          <div class="mi-prices"><span><i>صغير</i><b>40</b></span><span><i>وسط</i><b>60</b></span><span><i>كبير</i><b>80</b></span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="menu-section" id="m-meal">
+        <h3 class="menu-h">الوجبات</h3>
+<p class="menu-note">كل وجبة معاها أرز وخضار وعيش وسلطة وطحينة</p>        <ul class="menu-list">
+        <li class="menu-item mrow">
+          <p class="mi-name">وجبة فراخ مشوية على الفحم<small>ربع فرخة + أرز + خضار + عيش + سلطة + طحينة</small></p>
+          <div class="mi-prices"><span><i>صدر</i><b>100</b></span><span><i>ورك</i><b>90</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">وجبة كفتة<small>ربع كفتة + أرز + خضار + عيش + سلطة + طحينة</small></p>
+          <div class="mi-prices"><span><b>135</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">وجبة شيش طاووق<small>ربع شيش طاووق + أرز + خضار + عيش + سلطة + طحينة</small></p>
+          <div class="mi-prices"><span><b>125</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">وجبة ميكس مشاوي<small>ربع ميكس مشاوي + أرز + خضار + عيش + سلطة + طحينة</small></p>
+          <div class="mi-prices"><span><b>200</b></span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="menu-section" id="m-tray">
+        <h3 class="menu-h">صواني المشويات</h3>
+        <ul class="menu-list menu-list--plates">
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية الصحاب</h3>
+          <p class="price"><b>750</b><span>ج</span></p>
         </div>
-      </div>
-
-      <!-- السندوتشات -->
-      <div class="panel" id="p-sand" role="tabpanel" aria-labelledby="t-sand" hidden>
-        <div class="mtable">
-          <div class="mrow"><p class="mi-name">سندوتش كفتة</p>
-            <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش كباب</p>
-            <div class="mi-prices"><span><i>صغير</i><b>80</b></span><span><i>وسط</i><b>100</b></span><span><i>كبير</i><b>120</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش طرب</p>
-            <div class="mi-prices"><span><i>صغير</i><b>50</b></span><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>90</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش شيش طاووق</p>
-            <div class="mi-prices"><span><i>صغير</i><b>40</b></span><span><i>وسط</i><b>60</b></span><span><i>كبير</i><b>80</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش حواوشي على الفحم</p>
-            <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش حواوشي إسكندراني</p>
-            <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش حواوشي قورمة</p>
-            <div class="mi-prices"><span><i>صغير</i><b>40</b></span><span><i>وسط</i><b>60</b></span><span><i>كبير</i><b>80</b></span></div></div>
+        <p class="components">½ فرخة مشوية على الفحم · ¼ كفتة · ¼ شيش طاووق · ¼ ممبار · 2 حواوشي · فرشة أرز بسمتي · سلطة · طحينة · عيش</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية الأكيلة</h3>
+          <p class="price"><b>1000</b><span>ج</span></p>
         </div>
-      </div>
-
-      <!-- الوجبات -->
-      <div class="panel" id="p-meal" role="tabpanel" aria-labelledby="t-meal" hidden>
-        <div class="mtable">
-          <div class="mrow">
-            <p class="mi-name">وجبة فراخ مشوية على الفحم <small>ربع فرخة + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><i>صدر</i><b>100</b></span><span><i>ورك</i><b>90</b></span></div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">وجبة كفتة <small>ربع كفتة + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><b>135</b></span></div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">وجبة شيش طاووق <small>ربع شيش طاووق + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><b>125</b></span></div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">وجبة ميكس مشاوي <small>ربع ميكس مشاوي + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><b>200</b></span></div>
-          </div>
+        <p class="components">½ فرخة مشوية على الفحم · ¼ كفتة · ¼ شيش · ¼ سجق بلدي مشوي على الفحم · 2 حواوشي · ¼ ممبار · فرشة أرز بسمتي · سلطة · طحينة · عيش</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية العيلة</h3>
+          <p class="price"><b>1500</b><span>ج</span></p>
         </div>
-      </div>
-
-      <!-- صواني المشويات -->
-      <div class="panel" id="p-tray" role="tabpanel" aria-labelledby="t-tray" hidden>
-        <div class="platters">
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الصحاب</h3><p class="price"><b>750</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ فرخة مشوية على الفحم</li><li>¼ كفتة</li><li>¼ شيش طاووق</li><li>¼ ممبار</li>
-              <li>2 حواوشي</li><li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الأكيلة</h3><p class="price"><b>1000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ فرخة مشوية على الفحم</li><li>¼ كفتة</li><li>¼ شيش</li>
-              <li>¼ سجق بلدي مشوي على الفحم</li><li>2 حواوشي</li><li>¼ ممبار</li>
-              <li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية العيلة</h3><p class="price"><b>1500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة كاملة مشوية على الفحم</li><li>½ كفتة</li><li>½ شيش</li><li>½ طرب</li>
-              <li>½ ممبار</li><li>½ سجق شرقي مشوي على الفحم</li><li>أرز بسمتي</li>
-              <li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية العروسة</h3><p class="price"><b>2000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة مشوية على الفحم</li><li>½ كفتة</li><li>½ طرب</li><li>½ كباب</li><li>½ شيش</li>
-              <li>½ ممبار</li><li>2 شورية كوارع</li><li>2 حمامة محشية</li>
-              <li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الفرح</h3><p class="price"><b>2500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة ونصف مشوية على الفحم</li><li>1 كيلو كفتة</li><li>½ طرب</li>
-              <li>½ سجق بلدي مشوي على الفحم</li><li>½ كباب</li><li>½ كيلو شيش طاووق</li>
-              <li>½ ممبار</li><li>2 حمامة محشية</li><li>فرشة أرز بسمتي</li>
-              <li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الوكالة</h3><p class="price"><b>3000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة ونصف مشوية على الفحم</li><li>1 كيلو كفتة</li><li>½ كيلو كباب</li><li>½ بطة</li>
-              <li>½ سجق بلدي مشوي على الفحم</li><li>½ كيلو شيش طاووق</li><li>½ ممبار</li>
-              <li>3 حمامة محشية</li><li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
+        <p class="components">فرخة كاملة مشوية على الفحم · ½ كفتة · ½ شيش · ½ طرب · ½ ممبار · ½ سجق شرقي مشوي على الفحم · أرز بسمتي · سلطة · طحينة · عيش</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية العروسة</h3>
+          <p class="price"><b>2000</b><span>ج</span></p>
         </div>
-        <p class="note">يوجد صواني حسب طلب ورغبة العميل.</p>
-      </div>
-
-      <!-- صواني المسلط -->
-      <div class="panel" id="p-mas" role="tabpanel" aria-labelledby="t-mas" hidden>
-        <div class="platters">
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الحرش</h3><p class="price"><b>500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ كبدة</li><li>½ كلاوي</li><li>½ سجق</li><li>½ ممبار</li>
-              <li>2 شورية كوارع</li><li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الهوارس</h3><p class="price"><b>750</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ سمجين مشكل</li><li>¼ لحمة راس</li><li>½ ممبار</li><li>½ كبدة وكلاوي</li>
-              <li>½ سجق</li><li>3 شورية كوارع</li><li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية النخاع</h3><p class="price"><b>1000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ سمجين مشكل</li><li>¼ لحمة راس</li><li>½ ممبار</li><li>½ كبدة وكلاوي</li>
-              <li>½ لسان</li><li>2 شورية كوارع</li><li>طبق أرز بالشعرية</li>
-              <li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية حنكريشة الوكالة</h3><p class="price"><b>1500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>¼ لحمة راس</li><li>¼ سمجين مشكل</li><li>¼ ممبار</li><li>½ كبدة وكلاوي</li>
-              <li>طاجن عكاوي</li><li>طاجن كوارع</li><li>3 شورية كوارع</li>
-              <li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
+        <p class="components">فرخة مشوية على الفحم · ½ كفتة · ½ طرب · ½ كباب · ½ شيش · ½ ممبار · 2 شورية كوارع · 2 حمامة محشية · فرشة أرز بسمتي · سلطة · طحينة · عيش</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية الفرح</h3>
+          <p class="price"><b>2500</b><span>ج</span></p>
         </div>
-      </div>
-
-      <!-- الإضافات -->
-      <div class="panel" id="p-extra" role="tabpanel" aria-labelledby="t-extra" hidden>
-        <div class="mtable">
-          <div class="mrow"><p class="mi-name">محشي ورق عنب</p>
-            <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div></div>
-          <div class="mrow"><p class="mi-name">محشي كرنب</p>
-            <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div></div>
-          <div class="mrow"><p class="mi-name">محشي مشكل</p>
-            <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div></div>
-          <div class="mrow"><p class="mi-name">أرز أبيض</p>
-            <div class="mi-prices"><span><i>وسط</i><b>25</b></span><span><i>كبير</i><b>40</b></span></div></div>
-          <div class="mrow"><p class="mi-name">أرز شعيرية</p>
-            <div class="mi-prices"><span><i>وسط</i><b>25</b></span><span><i>كبير</i><b>40</b></span></div></div>
-          <div class="mrow"><p class="mi-name">أرز بسمتي</p>
-            <div class="mi-prices"><span><i>وسط</i><b>40</b></span><span><i>كبير</i><b>70</b></span></div></div>
+        <p class="components">فرخة ونصف مشوية على الفحم · 1 كيلو كفتة · ½ طرب · ½ سجق بلدي مشوي على الفحم · ½ كباب · ½ كيلو شيش طاووق · ½ ممبار · 2 حمامة محشية · فرشة أرز بسمتي · سلطة · طحينة · عيش</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية الوكالة</h3>
+          <p class="price"><b>3000</b><span>ج</span></p>
         </div>
-      </div>
+        <p class="components">فرخة ونصف مشوية على الفحم · 1 كيلو كفتة · ½ كيلو كباب · ½ بطة · ½ سجق بلدي مشوي على الفحم · ½ كيلو شيش طاووق · ½ ممبار · 3 حمامة محشية · فرشة أرز بسمتي · سلطة · طحينة · عيش</p>
+      </li>
+        </ul>
+      </section>
+      <section class="menu-section" id="m-mas">
+        <h3 class="menu-h">صواني المسلط</h3>
+        <ul class="menu-list menu-list--plates">
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية الحرش</h3>
+          <p class="price"><b>500</b><span>ج</span></p>
+        </div>
+        <p class="components">½ كبدة · ½ كلاوي · ½ سجق · ½ ممبار · 2 شورية كوارع · عيش · طحينة · سلطات</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية الهوارس</h3>
+          <p class="price"><b>750</b><span>ج</span></p>
+        </div>
+        <p class="components">½ سمجين مشكل · ¼ لحمة راس · ½ ممبار · ½ كبدة وكلاوي · ½ سجق · 3 شورية كوارع · عيش · طحينة · سلطات</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية النخاع</h3>
+          <p class="price"><b>1000</b><span>ج</span></p>
+        </div>
+        <p class="components">½ سمجين مشكل · ¼ لحمة راس · ½ ممبار · ½ كبدة وكلاوي · ½ لسان · 2 شورية كوارع · طبق أرز بالشعرية · عيش · طحينة · سلطات</p>
+      </li>
+      <li class="offer platter">
+        <div class="offer-head">
+          <h3>صينية حنكريشة الوكالة</h3>
+          <p class="price"><b>1500</b><span>ج</span></p>
+        </div>
+        <p class="components">¼ لحمة راس · ¼ سمجين مشكل · ¼ ممبار · ½ كبدة وكلاوي · طاجن عكاوي · طاجن كوارع · 3 شورية كوارع · عيش · طحينة · سلطات</p>
+      </li>
+        </ul>
+      </section>
+      <section class="menu-section" id="m-extra">
+        <h3 class="menu-h">المحشي والأرز</h3>
+        <ul class="menu-list">
+        <li class="menu-item mrow">
+          <p class="mi-name">محشي ورق عنب</p>
+          <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">محشي كرنب</p>
+          <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">محشي مشكل</p>
+          <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">أرز أبيض</p>
+          <div class="mi-prices"><span><i>وسط</i><b>25</b></span><span><i>كبير</i><b>40</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">أرز شعيرية</p>
+          <div class="mi-prices"><span><i>وسط</i><b>25</b></span><span><i>كبير</i><b>40</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">أرز بسمتي</p>
+          <div class="mi-prices"><span><i>وسط</i><b>40</b></span><span><i>كبير</i><b>70</b></span></div>
+        </li>
+        </ul>
+      </section>
+      <section class="menu-section" id="m-soup">
+        <h3 class="menu-h">الشوربة</h3>
+        <ul class="menu-list">
+        <li class="menu-item mrow">
+          <p class="mi-name">شوربة لسان عصفور</p>
+          <div class="mi-prices"><span><b>20</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">شوربة لحمة</p>
+          <div class="mi-prices"><span><b>20</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">شوربة كوارع سادة</p>
+          <div class="mi-prices"><span><b>20</b></span></div>
+        </li>
+        <li class="menu-item mrow">
+          <p class="mi-name">شوربة كوارع مخلية</p>
+          <div class="mi-prices"><span><b>50</b></span></div>
+        </li>
+        </ul>
+      </section>
 
-      <!-- الشوربة -->
-      <div class="panel" id="p-soup" role="tabpanel" aria-labelledby="t-soup" hidden>
-        <div class="mtable">
-          <div class="mrow"><p class="mi-name">شوربة لسان عصفور</p><div class="mi-prices"><span><b>20</b></span></div></div>
-          <div class="mrow"><p class="mi-name">شوربة لحمة</p><div class="mi-prices"><span><b>20</b></span></div></div>
-          <div class="mrow"><p class="mi-name">شوربة كوارع سادة</p><div class="mi-prices"><span><b>20</b></span></div></div>
-          <div class="mrow"><p class="mi-name">شوربة كوارع مخلية</p><div class="mi-prices"><span><b>50</b></span></div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= PHOTOS ================= -->
-  <section class="sec" id="photos">
+  <!-- ============ الصور ============ -->
+  <section class="sec sec-alt" id="photos">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow">من المطبخ</p>
-        <h2>من صور الوكالة</h2>
+      <header class="sec-head">
+        <h2 class="sec-title">من المطبخ</h2>
+        <p class="sec-note">صور من أطباق الوكالة نفسها.</p>
       </header>
-      <div class="gallery reveal">
-        <button class="shot" type="button" data-lb="assets/img/hero-1122.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/hero-800.webp" width="800" height="913" alt="صينية مشاوي على الفحم من الوكالة" loading="lazy" decoding="async">
-        </button>
-        <button class="shot" type="button" data-lb="assets/img/food-seafood.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/food-seafood.webp" width="900" height="1084" alt="طبق أسماك وجمبري من الوكالة" loading="lazy" decoding="async">
-        </button>
-        <button class="shot" type="button" data-lb="assets/img/food-tagine.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/food-tagine.webp" width="900" height="680" alt="طواجن من الوكالة" loading="lazy" decoding="async">
-        </button>
-        <button class="shot" type="button" data-lb="assets/img/food-meat.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/food-meat.webp" width="900" height="699" alt="لحوم مشوية من الوكالة" loading="lazy" decoding="async">
-        </button>
-      </div>
-
-      <!-- المشويات -->
-      <div class="panel is-on" id="p-grill" role="tabpanel" aria-labelledby="t-grill">
-        <div class="mtable">
-          <div class="mrow">
-            <p class="mi-name">كفتة بلدي مشوية على الفحم</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>125</b></span><span><i>ثلث كيلو</i><b>165</b></span>
-              <span><i>نصف كيلو</i><b>250</b></span><span><i>كيلو</i><b>500</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">كفتة ضاني</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>175</b></span><span><i>ثلث كيلو</i><b>230</b></span>
-              <span><i>نصف كيلو</i><b>350</b></span><span><i>كيلو</i><b>700</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">كباب بتلو</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>200</b></span><span><i>ثلث كيلو</i><b>265</b></span>
-              <span><i>نصف كيلو</i><b>400</b></span><span><i>كيلو</i><b>800</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">كباب ضاني</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>250</b></span><span><i>ثلث كيلو</i><b>335</b></span>
-              <span><i>نصف كيلو</i><b>500</b></span><span><i>كيلو</i><b>1000</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">طرب</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>200</b></span><span><i>ثلث كيلو</i><b>265</b></span>
-              <span><i>نصف كيلو</i><b>400</b></span><span><i>كيلو</i><b>800</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">ريش ضاني</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>275</b></span><span><i>ثلث كيلو</i><b>370</b></span>
-              <span><i>نصف كيلو</i><b>550</b></span><span><i>كيلو</i><b>1100</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">فراخ مشوية على الفحم <small>شيش / مسحب</small></p>
-            <div class="mi-prices">
-              <span><i>ربع فرخة</i><b>75</b></span><span><i>نصف فرخة</i><b>150</b></span>
-              <span><i>فرخة كاملة</i><b>300</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">شيش طاووق مشوي على الفحم</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>150</b></span><span><i>ثلث كيلو</i><b>200</b></span>
-              <span><i>نصف كيلو</i><b>300</b></span><span><i>كيلو</i><b>600</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">ميكس مشاوي <small>فراخ / كفتة / كباب / طرب</small></p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>185</b></span><span><i>ثلث كيلو</i><b>250</b></span>
-              <span><i>نصف كيلو</i><b>375</b></span><span><i>كيلو</i><b>750</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">سجق بلدي مشوي على الفحم</p>
-            <div class="mi-prices">
-              <span><i>ربع كيلو</i><b>125</b></span><span><i>ثلث كيلو</i><b>165</b></span>
-              <span><i>نصف كيلو</i><b>250</b></span><span><i>كيلو</i><b>500</b></span>
-            </div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">حمام مشوي</p>
-            <div class="mi-prices">
-              <span><i>نصف كيلو</i><b>170</b></span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- السندوتشات -->
-      <div class="panel" id="p-sand" role="tabpanel" aria-labelledby="t-sand" hidden>
-        <div class="mtable">
-          <div class="mrow"><p class="mi-name">سندوتش كفتة</p>
-            <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش كباب</p>
-            <div class="mi-prices"><span><i>صغير</i><b>80</b></span><span><i>وسط</i><b>100</b></span><span><i>كبير</i><b>120</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش طرب</p>
-            <div class="mi-prices"><span><i>صغير</i><b>50</b></span><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>90</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش شيش طاووق</p>
-            <div class="mi-prices"><span><i>صغير</i><b>40</b></span><span><i>وسط</i><b>60</b></span><span><i>كبير</i><b>80</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش حواوشي على الفحم</p>
-            <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش حواوشي إسكندراني</p>
-            <div class="mi-prices"><span><i>صغير</i><b>30</b></span><span><i>وسط</i><b>50</b></span><span><i>كبير</i><b>70</b></span></div></div>
-          <div class="mrow"><p class="mi-name">سندوتش حواوشي قورمة</p>
-            <div class="mi-prices"><span><i>صغير</i><b>40</b></span><span><i>وسط</i><b>60</b></span><span><i>كبير</i><b>80</b></span></div></div>
-        </div>
-      </div>
-
-      <!-- الوجبات -->
-      <div class="panel" id="p-meal" role="tabpanel" aria-labelledby="t-meal" hidden>
-        <div class="mtable">
-          <div class="mrow">
-            <p class="mi-name">وجبة فراخ مشوية على الفحم <small>ربع فرخة + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><i>صدر</i><b>100</b></span><span><i>ورك</i><b>90</b></span></div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">وجبة كفتة <small>ربع كفتة + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><b>135</b></span></div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">وجبة شيش طاووق <small>ربع شيش طاووق + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><b>125</b></span></div>
-          </div>
-          <div class="mrow">
-            <p class="mi-name">وجبة ميكس مشاوي <small>ربع ميكس مشاوي + أرز + خضار + عيش + سلطة + طحينة</small></p>
-            <div class="mi-prices"><span><b>200</b></span></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- صواني المشويات -->
-      <div class="panel" id="p-tray" role="tabpanel" aria-labelledby="t-tray" hidden>
-        <div class="platters">
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الصحاب</h3><p class="price"><b>750</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ فرخة مشوية على الفحم</li><li>¼ كفتة</li><li>¼ شيش طاووق</li><li>¼ ممبار</li>
-              <li>2 حواوشي</li><li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الأكيلة</h3><p class="price"><b>1000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ فرخة مشوية على الفحم</li><li>¼ كفتة</li><li>¼ شيش</li>
-              <li>¼ سجق بلدي مشوي على الفحم</li><li>2 حواوشي</li><li>¼ ممبار</li>
-              <li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية العيلة</h3><p class="price"><b>1500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة كاملة مشوية على الفحم</li><li>½ كفتة</li><li>½ شيش</li><li>½ طرب</li>
-              <li>½ ممبار</li><li>½ سجق شرقي مشوي على الفحم</li><li>أرز بسمتي</li>
-              <li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية العروسة</h3><p class="price"><b>2000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة مشوية على الفحم</li><li>½ كفتة</li><li>½ طرب</li><li>½ كباب</li><li>½ شيش</li>
-              <li>½ ممبار</li><li>2 شورية كوارع</li><li>2 حمامة محشية</li>
-              <li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الفرح</h3><p class="price"><b>2500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة ونصف مشوية على الفحم</li><li>1 كيلو كفتة</li><li>½ طرب</li>
-              <li>½ سجق بلدي مشوي على الفحم</li><li>½ كباب</li><li>½ كيلو شيش طاووق</li>
-              <li>½ ممبار</li><li>2 حمامة محشية</li><li>فرشة أرز بسمتي</li>
-              <li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الوكالة</h3><p class="price"><b>3000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>فرخة ونصف مشوية على الفحم</li><li>1 كيلو كفتة</li><li>½ كيلو كباب</li><li>½ بطة</li>
-              <li>½ سجق بلدي مشوي على الفحم</li><li>½ كيلو شيش طاووق</li><li>½ ممبار</li>
-              <li>3 حمامة محشية</li><li>فرشة أرز بسمتي</li><li>سلطة</li><li>طحينة</li><li>عيش</li>
-            </ul>
-          </article>
-        </div>
-        <p class="note">يوجد صواني حسب طلب ورغبة العميل.</p>
-      </div>
-
-      <!-- صواني المسلط -->
-      <div class="panel" id="p-mas" role="tabpanel" aria-labelledby="t-mas" hidden>
-        <div class="platters">
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الحرش</h3><p class="price"><b>500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ كبدة</li><li>½ كلاوي</li><li>½ سجق</li><li>½ ممبار</li>
-              <li>2 شورية كوارع</li><li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية الهوارس</h3><p class="price"><b>750</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ سمجين مشكل</li><li>¼ لحمة راس</li><li>½ ممبار</li><li>½ كبدة وكلاوي</li>
-              <li>½ سجق</li><li>3 شورية كوارع</li><li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية النخاع</h3><p class="price"><b>1000</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>½ سمجين مشكل</li><li>¼ لحمة راس</li><li>½ ممبار</li><li>½ كبدة وكلاوي</li>
-              <li>½ لسان</li><li>2 شورية كوارع</li><li>طبق أرز بالشعرية</li>
-              <li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
-          <article class="platter">
-            <div class="offer-head"><h3>صينية حنكريشة الوكالة</h3><p class="price"><b>1500</b><span>ج</span></p></div>
-            <ul class="components">
-              <li>¼ لحمة راس</li><li>¼ سمجين مشكل</li><li>¼ ممبار</li><li>½ كبدة وكلاوي</li>
-              <li>طاجن عكاوي</li><li>طاجن كوارع</li><li>3 شورية كوارع</li>
-              <li>عيش</li><li>طحينة</li><li>سلطات</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-
-      <!-- الإضافات -->
-      <div class="panel" id="p-extra" role="tabpanel" aria-labelledby="t-extra" hidden>
-        <div class="mtable">
-          <div class="mrow"><p class="mi-name">محشي ورق عنب</p>
-            <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div></div>
-          <div class="mrow"><p class="mi-name">محشي كرنب</p>
-            <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div></div>
-          <div class="mrow"><p class="mi-name">محشي مشكل</p>
-            <div class="mi-prices"><span><i>وسط</i><b>70</b></span><span><i>كبير</i><b>110</b></span></div></div>
-          <div class="mrow"><p class="mi-name">أرز أبيض</p>
-            <div class="mi-prices"><span><i>وسط</i><b>25</b></span><span><i>كبير</i><b>40</b></span></div></div>
-          <div class="mrow"><p class="mi-name">أرز شعيرية</p>
-            <div class="mi-prices"><span><i>وسط</i><b>25</b></span><span><i>كبير</i><b>40</b></span></div></div>
-          <div class="mrow"><p class="mi-name">أرز بسمتي</p>
-            <div class="mi-prices"><span><i>وسط</i><b>40</b></span><span><i>كبير</i><b>70</b></span></div></div>
-        </div>
-      </div>
-
-      <!-- الشوربة -->
-      <div class="panel" id="p-soup" role="tabpanel" aria-labelledby="t-soup" hidden>
-        <div class="mtable">
-          <div class="mrow"><p class="mi-name">شوربة لسان عصفور</p><div class="mi-prices"><span><b>20</b></span></div></div>
-          <div class="mrow"><p class="mi-name">شوربة لحمة</p><div class="mi-prices"><span><b>20</b></span></div></div>
-          <div class="mrow"><p class="mi-name">شوربة كوارع سادة</p><div class="mi-prices"><span><b>20</b></span></div></div>
-          <div class="mrow"><p class="mi-name">شوربة كوارع مخلية</p><div class="mi-prices"><span><b>50</b></span></div></div>
-        </div>
+      <div class="photo-grid">
+        <figure class="ph ph-a">
+          <button class="ph-btn" type="button" data-lb="assets/img/hero-1122.webp" data-cap="مشاوي على الفحم">
+            <img src="assets/img/hero-1122.webp" srcset="assets/img/hero-800.webp 800w, assets/img/hero-1122.webp 1122w" sizes="(min-width:900px) 50vw, 100vw" width="1122" height="913" alt="مشاوي على الفحم في صينية أرز" loading="lazy" decoding="async">
+          </button>
+          <figcaption>مشاوي على الفحم</figcaption>
+        </figure>
+        <figure class="ph ph-b">
+          <button class="ph-btn" type="button" data-lb="assets/img/food-seafood.webp" data-cap="أسماك وجمبري">
+            <img src="assets/img/food-seafood.webp" width="900" height="1084" alt="طبق أسماك وجمبري" loading="lazy" decoding="async">
+          </button>
+          <figcaption>أسماك وجمبري</figcaption>
+        </figure>
+        <figure class="ph ph-c">
+          <button class="ph-btn" type="button" data-lb="assets/img/food-tagine.webp" data-cap="طواجن">
+            <img src="assets/img/food-tagine.webp" width="900" height="680" alt="طواجن فخار" loading="lazy" decoding="async">
+          </button>
+          <figcaption>طواجن</figcaption>
+        </figure>
+        <figure class="ph ph-d">
+          <button class="ph-btn" type="button" data-lb="assets/img/food-meat.webp" data-cap="لحوم على العيش">
+            <img src="assets/img/food-meat.webp" width="900" height="699" alt="لحوم مشوية على عيش" loading="lazy" decoding="async">
+          </button>
+          <figcaption>لحوم على العيش</figcaption>
+        </figure>
+        <figure class="ph ph-e">
+          <button class="ph-btn" type="button" data-lb="assets/img/store.webp" data-cap="واجهة الوكالة">
+            <img src="assets/img/store.webp" width="900" height="600" alt="واجهة وكالة الجزيرة في بنها" loading="lazy" decoding="async">
+          </button>
+          <figcaption>واجهة الوكالة</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- ================= PHOTOS ================= -->
-  <section class="sec" id="photos">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow">من المطبخ</p>
-        <h2>من صور الوكالة</h2>
-      </header>
-      <div class="gallery reveal">
-        <button class="shot" type="button" data-lb="assets/img/food-seafood.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/food-seafood.webp" width="900" height="1084" alt="طبق أسماك وجمبري من الوكالة" loading="lazy" decoding="async">
-        </button>
-        <button class="shot" type="button" data-lb="assets/img/food-tagine.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/food-tagine.webp" width="900" height="680" alt="طواجن من الوكالة" loading="lazy" decoding="async">
-        </button>
-        <button class="shot" type="button" data-lb="assets/img/food-meat.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/food-meat.webp" width="900" height="636" alt="لحوم مشوية من الوكالة" loading="lazy" decoding="async">
-        </button>
-        <button class="shot" type="button" data-lb="assets/img/hero-1600.webp" data-cap="من أطباق الوكالة">
-          <img src="assets/img/hero-900.webp" width="900" height="637" alt="صينية مشاوي من الوكالة" loading="lazy" decoding="async">
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= ABOUT ================= -->
-  <section class="sec sec-alt" id="about">
-    <div class="wrap about">
-      <div class="about-txt reveal">
-        <p class="eyebrow">عن الوكالة</p>
-        <h2>الوكالة.. على الطريق السريع</h2>
-        <p>الوكالة مطعم مشويات وأسماك في بنها، على الطريق السريع قبل الوحدة الصحية.</p>
-        <p>المشاوي على الفحم، والصواني بتيجي بكل حاجة معاها: عيش وسلطة وطحينة. والتوصيل مجاني.</p>
-        <ul class="about-facts">
-          <li><b>مشويات على الفحم</b><span>كفتة، كباب، طرب، ريش، فراخ، شيش طاووق</span></li>
-          <li><b>قسم شرقي</b><span>محاشي وحمام وبط وممبار وبشاميل</span></li>
-          <li><b>صواني المسلط</b><span>كبدة وكلاوي وسمجين ولحمة راس</span></li>
-          <li><b>توصيل مجاني</b><span>على التليفون أو واتساب</span></li>
+  <!-- ============ عن الوكالة ============ -->
+  <section class="sec about" id="about">
+    <div class="wrap about-in">
+      <div class="about-txt">
+        <h2 class="sec-title">عن الوكالة</h2>
+        <p>مطعم بلدي في بنها، على الطريق السريع قبل الوحدة الصحية. مشويات على الفحم، أسماك، طواجن، محشي وصواني — بنفس أسعار المنيو المطبوع.</p>
+        <p>الطلب على واتساب أو تليفون، والتوصيل مجاني.</p>
+        <ul class="about-list">
+          <li><span>المشويات</span> على الفحم، بالكيلو والربع كيلو</li>
+          <li><span>الصواني</span> للعزايم واللمّات</li>
+          <li><span>التوصيل</span> مجاني</li>
         </ul>
       </div>
-      <figure class="about-pic reveal">
-        <img src="assets/img/store.webp" width="583" height="903" alt="واجهة مطعم وكالة الجزيرة بالليل" loading="lazy" decoding="async">
-        <figcaption>الوكالة بالليل — على الطريق السريع</figcaption>
+      <figure class="about-fig">
+        <img src="assets/img/store.webp" width="900" height="600" alt="واجهة وكالة الجزيرة في بنها" loading="lazy" decoding="async">
+        <figcaption>واجهة الوكالة — بنها، الطريق السريع</figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ================= PRINTED MENU ================= -->
+  <!-- ============ المنيو المطبوع ============ -->
   <section class="sec" id="menu-print">
     <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow">زي ما هي مطبوعة</p>
-        <h2>المنيو الأصلي</h2>
-        <p class="lead">صور المنيو كاملة. دوس على أي صفحة تكبّرها.</p>
+      <header class="sec-head">
+        <h2 class="sec-title">المنيو المطبوع</h2>
+        <p class="sec-note">صفحات المنيو الأصلية كاملة. دوس على أي صفحة تكبّرها.</p>
       </header>
-
       <div class="pages">
-        <button class="page" type="button" data-lb="assets/img/menu-1.webp" data-cap="العروض">
-          <img src="assets/img/menu-1.webp" width="900" height="900" alt="صفحة العروض في منيو الوكالة" loading="lazy" decoding="async">
-          <span>العروض</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-2.webp" data-cap="العروض — نسخة ملونة">
-          <img src="assets/img/menu-2.webp" width="900" height="900" alt="صفحة العروض — نسخة ملونة في منيو الوكالة" loading="lazy" decoding="async">
-          <span>العروض — نسخة ملونة</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-3.webp" data-cap="سندوتشات المشاوي ووجباتها">
-          <img src="assets/img/menu-3.webp" width="540" height="812" alt="صفحة سندوتشات المشاوي ووجباتها في منيو الوكالة" loading="lazy" decoding="async">
-          <span>سندوتشات المشاوي ووجباتها</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-4.webp" data-cap="المشويات على الفحم">
-          <img src="assets/img/menu-4.webp" width="540" height="812" alt="صفحة المشويات على الفحم في منيو الوكالة" loading="lazy" decoding="async">
-          <span>المشويات على الفحم</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-5.webp" data-cap="صواني المشويات وصواني المسلط">
-          <img src="assets/img/menu-5.webp" width="540" height="812" alt="صفحة صواني المشويات وصواني المسلط في منيو الوكالة" loading="lazy" decoding="async">
-          <span>صواني المشويات وصواني المسلط</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-6.webp" data-cap="القسم الشرقي">
-          <img src="assets/img/menu-6.webp" width="540" height="812" alt="صفحة القسم الشرقي في منيو الوكالة" loading="lazy" decoding="async">
-          <span>القسم الشرقي</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-7.webp" data-cap="الإضافات والشوربة">
-          <img src="assets/img/menu-7.webp" width="540" height="812" alt="صفحة الإضافات والشوربة في منيو الوكالة" loading="lazy" decoding="async">
-          <span>الإضافات والشوربة</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-8.webp" data-cap="الأسماك والوجبات والتسويات والمحليات">
-          <img src="assets/img/menu-8.webp" width="1100" height="777" alt="صفحة الأسماك والوجبات والتسويات والمحليات في منيو الوكالة" loading="lazy" decoding="async">
-          <span>الأسماك والوجبات والتسويات والمحليات</span>
-        </button>
-        <button class="page" type="button" data-lb="assets/img/menu-9.webp" data-cap="الطواجن والسلطات والصواني والسندوتشات والمكرونات">
-          <img src="assets/img/menu-9.webp" width="1100" height="778" alt="صفحة الطواجن والسلطات والصواني والسندوتشات والمكرونات في منيو الوكالة" loading="lazy" decoding="async">
-          <span>الطواجن والسلطات والصواني والسندوتشات والمكرونات</span>
-        </button>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-1.webp" data-cap="العروض">
+            <img src="assets/img/menu-1.webp" width="900" height="900" alt="صفحة العروض من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>العروض</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-2.webp" data-cap="العروض — نسخة ملونة">
+            <img src="assets/img/menu-2.webp" width="900" height="900" alt="صفحة العروض — نسخة ملونة من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>العروض — نسخة ملونة</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-3.webp" data-cap="سندوتشات المشاوي ووجباتها">
+            <img src="assets/img/menu-3.webp" width="540" height="812" alt="صفحة سندوتشات المشاوي ووجباتها من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>سندوتشات المشاوي ووجباتها</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-4.webp" data-cap="المشويات على الفحم">
+            <img src="assets/img/menu-4.webp" width="540" height="812" alt="صفحة المشويات على الفحم من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>المشويات على الفحم</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-5.webp" data-cap="صواني المشويات وصواني المسلط">
+            <img src="assets/img/menu-5.webp" width="540" height="812" alt="صفحة صواني المشويات وصواني المسلط من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>صواني المشويات وصواني المسلط</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-6.webp" data-cap="القسم الشرقي">
+            <img src="assets/img/menu-6.webp" width="540" height="812" alt="صفحة القسم الشرقي من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>القسم الشرقي</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-7.webp" data-cap="الإضافات والشوربة">
+            <img src="assets/img/menu-7.webp" width="540" height="812" alt="صفحة الإضافات والشوربة من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>الإضافات والشوربة</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-8.webp" data-cap="الأسماك والوجبات والتسويات">
+            <img src="assets/img/menu-8.webp" width="1100" height="777" alt="صفحة الأسماك والوجبات والتسويات من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>الأسماك والوجبات والتسويات</figcaption>
+        </figure>
+        <figure class="page">
+          <button class="page-btn" type="button" data-lb="assets/img/menu-9.webp" data-cap="الطواجن والسلطات والصواني">
+            <img src="assets/img/menu-9.webp" width="1100" height="778" alt="صفحة الطواجن والسلطات والصواني من منيو الوكالة" loading="lazy" decoding="async">
+          </button>
+          <figcaption>الطواجن والسلطات والصواني</figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- ================= CONTACT ================= -->
-  <section class="sec contact" id="contact">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow">تعالى أو كلمنا</p>
-        <h2>مكاننا والتليفون</h2>
-      </header>
-      <div class="contact-grid">
-        <div class="cbox reveal">
-          <h3>العنوان</h3>
-          <p>بنها — الطريق السريع، قبل الوحدة الصحية</p>
-        </div>
-        <div class="cbox reveal">
-          <h3>تليفون</h3>
-          <p><a href="tel:+201067815873" dir="ltr">01067815873</a></p>
-          <p><a href="tel:+201070299549" dir="ltr">01070299549</a></p>
-        </div>
-        <div class="cbox reveal">
-          <h3>واتساب</h3>
-          <p><a href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">ابعت طلبك على واتساب</a></p>
-        </div>
-        <div class="cbox reveal">
-          <h3>التوصيل</h3>
-          <p>توصيل مجاني</p>
-        </div>
+  <!-- ============ مكاننا ============ -->
+  <section class="sec sec-alt visit" id="visit">
+    <div class="wrap visit-in">
+      <div class="visit-col">
+        <h2 class="sec-title">مكاننا</h2>
+        <p class="visit-addr">بنها — الطريق السريع، قبل الوحدة الصحية</p>
+        <p class="visit-note">لو محتاج توصل، كلمنا ونوصّلك.</p>
       </div>
-      <div class="contact-cta reveal">
-        <a class="btn btn-gold" href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">اطلب على واتساب</a>
-        <a class="btn btn-ghost" href="tel:+201067815873">اتصل بينا</a>
+      <div class="visit-col">
+        <h3 class="visit-h">تليفون</h3>
+        <p class="visit-line"><a href="tel:+201067815873" dir="ltr">01067815873</a></p>
+        <p class="visit-line"><a href="tel:+201070299549" dir="ltr">01070299549</a></p>
+      </div>
+      <div class="visit-col">
+        <h3 class="visit-h">الطلب والتوصيل</h3>
+        <p class="visit-line"><a href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">واتساب</a></p>
+        <p class="visit-line">توصيل مجاني</p>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="foot">
+<!-- ============ الفوتر ============ -->
+<footer class="site-foot">
   <div class="wrap foot-in">
-    <img class="foot-mark" src="assets/img/logo.png" width="600" height="600" alt="" loading="lazy">
-    <p class="foot-name">وكالة الجزيرة</p>
-    <p class="foot-slogan">الأكل البلدي.. دايماً الاختيار الصح</p>
-    <p class="foot-line">مشويات على الفحم وأسماك — بنها، الطريق السريع قبل الوحدة الصحية — توصيل مجاني</p>
-    <p class="foot-credit">تصميم وتنفيذ: زياد السيد</p>
+    <div class="foot-brand">
+      <img class="foot-mark" src="assets/img/logo.png" width="600" height="600" alt="" loading="lazy">
+      <div>
+        <p class="foot-name">وكالة الجزيرة</p>
+        <p class="foot-slogan">الأكل البلدي.. دايماً الاختيار الصح</p>
+      </div>
+    </div>
+    <nav class="foot-nav" aria-label="روابط">
+      <a href="#menu">المنيو</a>
+      <a href="#offers">العروض</a>
+      <a href="#photos">الصور</a>
+      <a href="#menu-print">المنيو المطبوع</a>
+      <a href="#visit">مكاننا</a>
+    </nav>
+    <div class="foot-facts">
+      <p>بنها — الطريق السريع، قبل الوحدة الصحية</p>
+      <p><a href="tel:+201067815873" dir="ltr">01067815873</a> · <a href="tel:+201070299549" dir="ltr">01070299549</a></p>
+      <p>توصيل مجاني</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>© <span id="year">2026</span> وكالة الجزيرة</p>
+    <p>تصميم وتنفيذ: زياد السيد</p>
   </div>
 </footer>
 
-<div class="bar" id="bar" aria-hidden="true">
-  <a class="bar-btn bar-wa" href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">اطلب على واتساب</a>
+<!-- ============ شريط الموبايل ============ -->
+<div class="bar" id="bar">
+  <button class="bar-btn bar-cart" id="cart-open-bar" type="button">السلة <span class="bar-count" id="bar-count">0</span></button>
+  <a class="bar-btn bar-wa" href="https://wa.me/201067815873?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%88%D9%83%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9" target="_blank" rel="noopener">واتساب</a>
   <a class="bar-btn bar-tel" href="tel:+201067815873">اتصل</a>
 </div>
 
+<!-- ============ السلة ============ -->
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-title" aria-hidden="true">
+  <header class="dr-head">
+    <h2 id="dr-title">السلة</h2>
+    <button class="dr-x" id="dr-close" type="button" aria-label="قفل">×</button>
+  </header>
+  <div class="dr-body" id="dr-body"></div>
+  <footer class="dr-foot" id="dr-foot"></footer>
+</aside>
+
+<!-- ============ إتمام الطلب ============ -->
+<section class="checkout" id="checkout" role="dialog" aria-modal="true" aria-labelledby="co-title" aria-hidden="true">
+  <header class="co-head">
+    <button class="co-back" id="co-back" type="button" aria-label="رجوع للسلة">→</button>
+    <h2 id="co-title">إتمام الطلب</h2>
+  </header>
+
+  <form class="co-form" id="co-form" novalidate>
+    <div class="co-sum" id="co-sum"></div>
+
+    <div class="fld">
+      <label for="co-name">الاسم</label>
+      <input id="co-name" name="name" type="text" autocomplete="name" placeholder="اسمك">
+      <p class="err">اكتب اسمك (٣ حروف على الأقل).</p>
+    </div>
+
+    <div class="fld">
+      <label for="co-phone">التليفون <span class="hint">١١ رقم بالظبط</span></label>
+      <input id="co-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14" placeholder="01xxxxxxxxx" dir="ltr">
+      <p class="err">رقم مصري ١١ رقم يبدأ بـ 010 أو 011 أو 012 أو 015.</p>
+    </div>
+
+    <div class="fld">
+      <p class="lbl">نوع الطلب</p>
+      <div class="seg">
+        <label><input type="radio" name="otype" value="delivery" checked><span>توصيل للعنوان</span></label>
+        <label><input type="radio" name="otype" value="pickup"><span>استلام من الفرع</span></label>
+      </div>
+    </div>
+
+    <div class="fld">
+      <label for="co-addr">العنوان بالتفصيل</label>
+      <textarea id="co-addr" name="address" rows="2" placeholder="الشارع، العلامة اللي جنبك، الدور"></textarea>
+      <p class="err">اكتب العنوان بالتفصيل عشان الدليفري يوصلك.</p>
+    </div>
+
+    <div class="fld">
+      <label for="co-notes">ملاحظات <span class="hint">اختياري</span></label>
+      <textarea id="co-notes" name="notes" rows="2" placeholder="مثلاً: بدون شطة، أو وقت التسليم"></textarea>
+    </div>
+
+    <div class="fld">
+      <p class="lbl">طريقة الدفع</p>
+      <div class="seg">
+        <label><input type="radio" name="pay" value="cash" checked><span>كاش عند الاستلام</span></label>
+        <label><input type="radio" name="pay" value="instapay"><span>انستاباي</span></label>
+        <label><input type="radio" name="pay" value="voda"><span>فودافون كاش</span></label>
+      </div>
+    </div>
+
+    <details class="co-prev">
+      <summary>معاينة الرسالة اللي هتتبعت</summary>
+      <pre id="co-prev-txt"></pre>
+    </details>
+
+    <button class="co-send" type="submit">ابعت الطلب على واتساب</button>
+    <p class="co-fine">هيتفتح واتساب على رقم المطعم والرسالة جاهزة — دوس إرسال عندك.</p>
+
+    <div class="co-after" id="co-after">
+      <p>لو واتساب مفتحش لوحده، <a id="co-link" href="#" target="_blank" rel="noopener">دوس هنا عشان تفتحه</a>.</p>
+      <button class="co-copy" id="co-copy" type="button">انسخ الرسالة</button>
+    </div>
+  </form>
+</section>
+
+<!-- ============ مودال اختيار الحجم ============ -->
+<dialog class="opt" id="opt">
+  <div class="opt-head">
+    <h3></h3>
+    <p></p>
+  </div>
+  <div class="opt-body"></div>
+  <div class="opt-foot">
+    <button class="dr-go opt-add" type="button">أضف للسلة</button>
+    <button class="opt-cancel" type="button">إلغاء</button>
+  </div>
+</dialog>
+
+<!-- ============ تكبير الصور ============ -->
 <dialog class="lb" id="lb">
   <button class="lb-close" type="button" aria-label="قفل">×</button>
   <button class="lb-nav lb-prev" type="button" aria-label="اللي قبلها">›</button>
@@ -879,6 +713,10 @@
   <button class="lb-nav lb-next" type="button" aria-label="اللي بعدها">‹</button>
 </dialog>
 
-<script src="script.js" defer></script>
+<div class="toast" id="toast" aria-live="polite"><span></span></div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js" defer></script>
+<script src="js/cart.js" defer></script>
 </body>
 </html>
