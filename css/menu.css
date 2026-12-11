@@ -41,9 +41,9 @@
 /* ---------- الوجبات: كروت بصور ---------- */
 .msec-meal{background:var(--paper-3)}
 .dish-grid{display:grid;gap:clamp(12px,2vw,22px);grid-template-columns:repeat(2,minmax(0,1fr))}
-.dish-card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column}
+.dish-card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;height:100%}
 .dish-img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.dish-body{padding:12px 12px 14px;display:grid;gap:10px}
+.dish-body{padding:12px 12px 14px;display:grid;gap:10px;grid-template-rows:1fr auto;flex:1}
 .dish-body .chip{min-width:0;width:100%}
 
 /* ---------- الصواني: صفوف بسعر في بلوك ---------- */
@@ -105,7 +105,7 @@
 
 @media(min-width:760px){
   .mrow{grid-template-columns:1fr auto;align-items:center;padding-block:12px}
-  .mrow .chips-4{width:min(460px,52vw)}
+  .mrow .chips-4{width:min(600px,52vw)}
   .crow-list{grid-template-columns:1fr 1fr}
   .dish-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .trow{grid-template-columns:auto 1fr auto}

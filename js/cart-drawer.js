@@ -62,9 +62,9 @@ window.WG = window.WG || {};
 
   function lineStepper(index, qty) {
     return '<div class="step">' +
-      '<button type="button" data-step="-1" data-i="' + index + '" aria-label="تقليل">−</button>' +
-      '<span class="st-q">' + qty + '</span>' +
       '<button type="button" data-step="1" data-i="' + index + '" aria-label="زيادة">+</button>' +
+      '<span class="st-q">' + qty + '</span>' +
+      '<button type="button" data-step="-1" data-i="' + index + '" aria-label="تقليل">−</button>' +
       '</div>';
   }
 

@@ -68,22 +68,19 @@ body:not(.is-intro) .hero-mark-svg{animation:breathe 3s ease-in-out 3.6s infinit
 .hero-mark-svg .bd-lid{transform-box:fill-box;transform-origin:50% 50%;transform:scaleY(0)}
 
 /* الغمزة: الجفن ينزل ١٤٠ms، يثبت ٩٠ms، ويفتح ٢٢٠ms */
-.hero-mark-svg.is-wink .bd-wink{animation:hwOn 140ms cubic-bezier(.4,0,.2,1) forwards,hwOff 220ms 290ms cubic-bezier(.2,.8,.2,1) forwards}
-.hero-mark-svg.is-wink .bd-lid{animation:hlidDown 140ms cubic-bezier(.4,0,.2,1) forwards,hlidUp 220ms 290ms cubic-bezier(.2,.8,.2,1) forwards}
+.bd-svg.is-wink .bd-wink{animation:hwOn 140ms cubic-bezier(.4,0,.2,1) forwards,hwOff 220ms 290ms cubic-bezier(.2,.8,.2,1) forwards}
+.bd-svg.is-wink .bd-lid{animation:hlidDown 140ms cubic-bezier(.4,0,.2,1) forwards,hlidUp 220ms 290ms cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes hwOn{from{opacity:0}to{opacity:1}}
 @keyframes hwOff{from{opacity:1}to{opacity:0}}
 @keyframes hlidDown{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes hlidUp{from{transform:scaleY(1)}to{transform:scaleY(0)}}
 
 /* الابتسامة: طرفي الفم ٣px لفوق، الخدود ١px، تثبت ٧٠٠ms، وترجع في ٥٠٠ms */
-.hero-mark-svg.is-wink .bd-mouthwrap{animation:hwOn 200ms cubic-bezier(.4,0,.2,1) forwards,hwOff 300ms 1450ms cubic-bezier(.4,0,.2,1) forwards}
-.hero-mark-svg.is-wink .bd-mouth{animation:smileUp 250ms cubic-bezier(.22,.8,.2,1) forwards,smileDown 500ms 950ms cubic-bezier(.4,0,.2,1) forwards}
-.hero-mark-svg.is-wink .bd-glint{animation:hwOn 200ms 500ms cubic-bezier(.4,0,.2,1) forwards,hwOff 300ms 1300ms cubic-bezier(.4,0,.2,1) forwards}
-.hero-mark-svg.is-wink .bd-portrait{animation:cheeksUp 250ms cubic-bezier(.22,.8,.2,1) forwards,cheeksDown 500ms 950ms cubic-bezier(.4,0,.2,1) forwards}
+.bd-svg.is-wink .bd-mouthwrap{animation:hwOn 200ms cubic-bezier(.4,0,.2,1) forwards,hwOff 300ms 2200ms cubic-bezier(.4,0,.2,1) forwards}
+.bd-svg.is-wink .bd-mouth{animation:smileUp 250ms cubic-bezier(.22,.8,.2,1) forwards,smileDown 500ms 1900ms cubic-bezier(.4,0,.2,1) forwards}
+.bd-svg.is-wink .bd-glint{animation:hwOn 200ms 500ms cubic-bezier(.4,0,.2,1) forwards,hwOff 300ms 1300ms cubic-bezier(.4,0,.2,1) forwards}
 @keyframes smileUp{from{d:path("M54.7 66.3 Q59.8 67 64.7 66.3")}to{d:path("M54.7 62.9 Q59.8 67 64.7 62.9")}}
 @keyframes smileDown{from{d:path("M54.7 62.9 Q59.8 67 64.7 62.9")}to{d:path("M54.7 66.3 Q59.8 67 64.7 66.3")}}
-@keyframes cheeksUp{to{transform:translateY(-2px)}}
-@keyframes cheeksDown{from{transform:translateY(-2px)}to{transform:none}}
 
 /* ---------- الاسم يترسم: كل الاسم بيتكشف من اليمين للشمال، وخط رفيع بيمشي قبله ---------- */
 .hero-title.draw{position:relative;clip-path:inset(-12% 0 -12% 100%)}

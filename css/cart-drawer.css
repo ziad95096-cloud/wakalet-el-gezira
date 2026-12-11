@@ -54,14 +54,14 @@
 }
 .dr-rm:hover{color:var(--accent)}
 
-.step{display:inline-flex;align-items:center;border:1px solid var(--line)}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:3px;background:var(--paper-3)}
 .step button{
   width:var(--tap);height:var(--tap);display:grid;place-items:center;
   background:none;border:0;color:var(--ink-2);font-size:1.05rem;line-height:1;cursor:pointer;
   transition:background .15s var(--ease),color .15s var(--ease);
 }
 .step button:hover{background:rgba(36,26,18,.06);color:var(--ink)}
-.step .st-q{min-width:30px;text-align:center;font-size:var(--fs-13);font-weight:600;font-variant-numeric:tabular-nums}
+.step .st-q{min-width:34px;text-align:center;font-size:var(--fs-13);font-weight:600;font-variant-numeric:tabular-nums}
 
 .dr-foot{
   padding:14px 18px calc(14px + env(safe-area-inset-bottom));
@@ -77,11 +77,11 @@
 .dr-sum b{font-family:var(--font-disp);font-weight:700;font-size:var(--fs-28);color:var(--accent);font-variant-numeric:tabular-nums}
 .dr-min{font-size:var(--fs-12);color:var(--accent-2);margin-bottom:.7em;line-height:1.8}
 .dr-go{
-  width:100%;min-height:var(--tap);padding:.85em;border:0;cursor:pointer;
-  background:var(--ink);color:var(--paper);font-size:var(--fs-14);font-weight:600;
+  width:100%;min-height:52px;padding:.85em;border:0;border-radius:3px;cursor:pointer;
+  background:var(--accent);color:#fff;font-size:var(--fs-15);font-weight:600;
   transition:background .2s var(--ease);
 }
-.dr-go:hover{background:#3a2b1d}
+.dr-go:hover{background:var(--accent-2)}
 .dr-go[disabled]{opacity:.4;cursor:not-allowed}
 .dr-clear{
   width:100%;min-height:var(--tap);margin-top:.5em;padding:.55em;background:none;

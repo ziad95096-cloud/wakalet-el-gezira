@@ -7,8 +7,9 @@
   var body = document.body;
   if (!intro) { body.classList.remove('is-intro'); return; }
 
-  var DURATION = 2800;
-  var WINK_AT = 3400;
+  var DURATION = 4200;
+  var WINK_AT = 2200;
+  var HERO_WINK_AT = 4300;
   var finished = false;
   var timer = null;
 
@@ -32,10 +33,16 @@
   timer = setTimeout(finish, DURATION);
 
   /* الغمزة والابتسامة على بادج الهيرو، مرة واحدة في الصفحة، بعد ما المقدمة تخلص */
+  var introBadge = intro.querySelector('.bd-svg');
+  setTimeout(function () {
+    if (introBadge) introBadge.classList.add('is-wink');
+  }, WINK_AT);
+
+  /* وبعد ما الصفحة تبان، نفس الغمزة على بادج الهيرو */
   var heroBadge = document.querySelector('.hero-mark-svg');
   setTimeout(function () {
     if (heroBadge) heroBadge.classList.add('is-wink');
-  }, WINK_AT);
+  }, HERO_WINK_AT);
 
   ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (ev) {
     window.addEventListener(ev, finish, { once: true, passive: true });

@@ -1,5 +1,5 @@
 /* ============================================================
-   وكالة الجزيرة — مقدمة اللوجو (٢.٨ ثانية)
+   وكالة الجزيرة — مقدمة اللوجو (٣.٩ ثانية)
    ٠–١.٠    الحلقة ترتسم (قوسين)
    ٠.٩–١.٩  الحروف تظهر، ٣٠ms بين كل حرف
    ١.٨      النقطتين تنط
@@ -32,7 +32,7 @@ body:not(.is-intro) .intro{display:none}
 
 /* الغمزة والابتسامة: طبقة بتغطي العين والفم بلون الورق، وبترجع تختفي،
    فاللوجو بيرجع مطابق للأصل بالحرف */
-.bd-wink,.bd-mouthwrap{opacity:0}
+.bd-wink,.bd-mouthwrap,.bd-glint{opacity:0}
 .bd-lid{transform-box:fill-box;transform-origin:50% 50%;transform:scaleY(0)}
 .bd-mouth{transform-box:fill-box;transform-origin:50% 50%}
 
@@ -76,7 +76,7 @@ body:not(.is-intro) .intro{display:none}
 }
 
 /* ---------- اللمعة: تدرّج ضوء، مش شريط أبيض ---------- */
-.intro.run .bd-shine{animation:shine 1.05s 2.1s cubic-bezier(.4,0,.35,1) forwards}
+.intro.run .bd-shine{animation:shine 1.05s 1.35s cubic-bezier(.4,0,.35,1) forwards}
 @keyframes shine{
   0%{opacity:0;transform:translateX(34px)}
   18%{opacity:.9}

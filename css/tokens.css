@@ -75,29 +75,40 @@ small{font-size:var(--fs-12)}
 .btn-ghost:hover{border-color:var(--ink)}
 
 .chip{
-  display:inline-flex;align-items:center;justify-content:space-between;gap:.5em;
-  min-height:var(--tap);min-width:96px;padding:.35em .7em;
-  background:var(--paper-3);border:1px solid var(--line);border-radius:2px;
-  font-size:var(--fs-13);cursor:pointer;
-  transition:border-color .18s var(--ease),background .18s var(--ease),transform .12s var(--ease);
+  position:relative;
+  display:inline-flex;align-items:center;justify-content:flex-start;gap:.45em;
+  min-height:48px;min-width:0;padding:.4em .7em;padding-inline-end:2.35em;
+  background:var(--paper-3);border:1px solid var(--line);border-radius:3px;
+  font-size:var(--fs-13);cursor:pointer;text-align:start;
+  transition:border-color .18s var(--ease),background .18s var(--ease),transform .12s var(--ease),box-shadow .18s var(--ease);
 }
-.chip:hover{border-color:var(--accent);background:#fff}
+/* علامة الإضافة: دايرة صغيرة على طرف الزرار، وبتتحول لعدد لما الصنف يبقى في السلة */
+.chip::after{
+  content:"+";position:absolute;inset-inline-end:.6em;top:50%;transform:translateY(-50%);
+  width:20px;height:20px;border-radius:999px;
+  background:var(--accent);color:#fff;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:15px;font-weight:600;line-height:1;
+}
+.chip:hover{border-color:var(--accent);background:#fff;box-shadow:0 1px 2px rgba(36,26,18,.07)}
 .chip:active{transform:translateY(1px)}
-.chip-v{display:inline-flex;align-items:baseline;gap:2px;font-variant-numeric:tabular-nums}
-.chip-v b{font-size:var(--fs-16);font-weight:600;line-height:1}
-.chip-v i{font-style:normal;font-size:var(--fs-11);color:var(--ink-3)}
-.chip-l{color:var(--ink-3);font-size:var(--fs-12);white-space:nowrap}
 .chip.is-in{border-color:var(--accent);background:#fff}
+.chip.is-in::after{content:none}
+.chip-v{order:-1;display:inline-flex;align-items:baseline;gap:2px;font-variant-numeric:tabular-nums;flex:0 0 auto}
+.chip-v b{font-size:var(--fs-16);font-weight:700;line-height:1.15}
+.chip-v i{font-style:normal;font-size:var(--fs-11);color:var(--ink-3)}
+.chip-l{color:var(--ink-3);font-size:var(--fs-12);white-space:nowrap;min-width:0}
 .chip.is-in .chip-v b{color:var(--accent)}
 .chip .chip-n{
-  display:none;min-width:18px;height:18px;padding:0 4px;border-radius:999px;
+  display:none;position:absolute;inset-inline-end:.6em;top:50%;transform:translateY(-50%);
+  min-width:20px;height:20px;padding:0 4px;border-radius:999px;
   background:var(--accent);color:#fff;font-size:var(--fs-11);
   align-items:center;justify-content:center;font-variant-numeric:tabular-nums;
 }
 .chip.is-in .chip-n{display:inline-flex}
 
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.chips-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
