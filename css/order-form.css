@@ -1,0 +1,93 @@
+/* ============================================================
+   وكالة الجزيرة — إتمام الطلب
+   ============================================================ */
+
+.checkout{
+  position:fixed;inset:0;z-index:90;display:flex;flex-direction:column;
+  background:var(--paper);transform:translateY(100%);visibility:hidden;
+  transition:transform .32s var(--ease),visibility .32s;
+}
+.checkout.is-open{transform:none;visibility:visible}
+
+.co-head{
+  display:flex;align-items:center;gap:12px;
+  padding:12px 18px;border-bottom:1px solid var(--line);background:var(--paper);
+}
+.co-head h2{font-family:var(--font-disp);font-weight:700;font-size:var(--fs-20)}
+.co-back{
+  width:var(--tap);height:var(--tap);display:grid;place-items:center;
+  background:none;border:1px solid var(--line);color:var(--ink);
+  font-size:1rem;cursor:pointer;
+}
+.co-back:hover{border-color:var(--ink)}
+
+.co-form{
+  flex:1 1 auto;overflow:auto;
+  padding:18px 18px calc(26px + env(safe-area-inset-bottom));
+  max-width:600px;margin-inline:auto;width:100%;
+}
+.co-sum{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  padding:10px 12px;margin-bottom:18px;
+  border:1px solid var(--line);background:var(--paper-2);
+  font-size:var(--fs-12);color:var(--ink-2);
+}
+.co-sum b{font-family:var(--font-disp);font-size:var(--fs-20);color:var(--accent);font-variant-numeric:tabular-nums}
+
+.fld{margin-bottom:15px}
+.fld > label,.fld > .lbl{display:block;font-size:var(--fs-13);font-weight:600;margin-bottom:.4em}
+.fld .hint{font-size:var(--fs-11);color:var(--ink-3);font-weight:400}
+.fld input[type=text],.fld input[type=tel],.fld textarea{
+  width:100%;min-height:var(--tap);padding:.7em .8em;background:#fffdf8;
+  border:1px solid var(--line);color:var(--ink);
+  font-family:inherit;font-size:var(--fs-14);
+  transition:border-color .2s var(--ease);
+}
+.fld input::placeholder,.fld textarea::placeholder{color:#a2937e}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--ink)}
+.fld textarea{resize:vertical;min-height:70px;line-height:1.8}
+.fld.is-bad input,.fld.is-bad textarea{border-color:var(--accent);background:#fdf3f0}
+.err{display:none;font-size:var(--fs-12);color:var(--accent);margin-top:.35em}
+.fld.is-bad .err{display:block}
+
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{flex:1 1 130px;position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{
+  display:flex;align-items:center;justify-content:center;min-height:var(--tap);
+  padding:.5em;border:1px solid var(--line);color:var(--ink-2);
+  font-size:var(--fs-13);font-weight:600;transition:all .18s var(--ease);
+}
+.seg label:hover span{border-color:var(--ink-2)}
+.seg input:checked + span{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.seg input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+
+.co-prev{margin:2px 0 18px;border:1px solid var(--line);background:#fffdf8}
+.co-prev summary{padding:.7em .8em;font-size:var(--fs-12);color:var(--ink-2);cursor:pointer;min-height:var(--tap);display:flex;align-items:center}
+.co-prev pre{
+  margin:0;padding:0 .8em .8em;white-space:pre-wrap;word-wrap:break-word;
+  font-family:inherit;font-size:var(--fs-12);line-height:1.95;color:var(--ink-2);
+}
+.co-send{
+  width:100%;min-height:52px;padding:.95em;border:0;cursor:pointer;
+  background:var(--accent);color:#fff;font-size:var(--fs-15);font-weight:600;
+  transition:background .2s var(--ease);
+}
+.co-send:hover{background:var(--accent-2)}
+.co-fine{font-size:var(--fs-11);color:var(--ink-3);margin-top:10px;text-align:center;line-height:1.8}
+.co-after{
+  display:none;margin-top:14px;padding:12px;
+  border:1px solid var(--line);background:var(--paper-2);
+  font-size:var(--fs-13);line-height:1.9;
+}
+.co-after.is-on{display:block}
+.co-after a{color:var(--accent);font-weight:600}
+.co-copy{
+  margin-top:.6em;min-height:var(--tap);padding:.5em 1em;background:none;cursor:pointer;
+  border:1px solid var(--line);color:var(--ink-2);font-size:var(--fs-12);
+}
+.co-copy:hover{border-color:var(--ink)}
+
+@media(prefers-reduced-motion:reduce){
+  .checkout{transition:none}
+}

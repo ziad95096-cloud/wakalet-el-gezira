@@ -6,49 +6,15 @@
 
 body{background:#fff;color:#000;font-size:11pt;line-height:1.55}
 
-.topbar,.site-head,.hero,.bar,.drawer,.checkout,.scrim,.toast,.opt,.lb,
-.site-foot .foot-nav,.visit,.photo-grid,.pages,.hero-actions,
-.pctl,.cart-btn,.nav-toggle,.co-after{display:none !important}
+.intro,.topbar,.site-head,.hero,.marquee,.catbar,.bar,.mobile-bar,.drawer,.checkout,.scrim,.toast,
+.lb,.site-foot .foot-nav,.visit,.photo-grid,.printed,.hero-cta,.cart-btn,.nav-toggle,
+.chip,.btn,.msec-note,.intro-skip,.co-after{display:none !important}
 
-.sec{padding:0 !important;background:#fff !important}
-.wrap{max-width:none;padding:0}
-.sec-head{margin-bottom:6mm}
-
-.hero-fig{display:block !important;height:auto !important}
-.hero-fig img{display:none}
-
-/* اسم المطعم والعنوان في أول الصفحة */
-.site-foot{display:block !important;background:#fff !important;color:#000 !important;padding:0 !important;border-top:1px solid #000;margin-top:6mm}
-.foot-in{display:block !important;padding:4mm 0 0 !important}
-.foot-brand{gap:0}
-.foot-mark{display:none}
-.foot-name{color:#000 !important;font-size:14pt}
-.foot-slogan,.foot-facts{color:#333 !important;font-size:9pt}
-.foot-facts a{color:#000 !important}
-.foot-bottom{border-color:#000;color:#333;padding:2mm 0 0;font-size:8pt}
-
-.sec-title{font-size:15pt;margin-bottom:2mm}
-.sec-note{font-size:9pt;color:#333}
-
-.offer-list{display:block !important}
-.offer{break-inside:avoid;page-break-inside:avoid;border-bottom:1px solid #ddd;padding:2mm 0}
-.offer-head h3{font-size:11pt}
-.price b{font-size:11pt}
-.components{font-size:9pt;color:#333}
-
-.menu-layout{display:block !important}
-.menu-nav{display:none !important}
-.menu-body{display:block !important}
-.menu-section{break-inside:avoid;page-break-inside:avoid;margin-bottom:5mm}
-.menu-h{font-size:12pt;border-bottom:1px solid #000;padding-bottom:1mm}
-.menu-item{
-  display:flex !important;justify-content:space-between;gap:6mm;
-  border-bottom:1px dotted #ccc;padding:1.4mm 0;
-}
-.mi-name{font-size:10pt;font-weight:600}
-.mi-name small{font-size:8pt;color:#444}
-.mi-prices{justify-content:flex-end !important;gap:4mm}
-.mi-prices i{font-size:7.5pt;color:#555}
-.mi-prices b{font-size:9.5pt}
-.about-in{display:block !important}
-.about-fig{display:none}
+body{padding:0 !important}
+.msec{border-top:1px solid #ccc;padding:10mm 0;break-inside:avoid}
+.msec-title{font-size:15pt}
+.item-name{font-size:11pt;font-weight:700}
+.tray-price{border:1px solid #000;color:#000;background:none;min-width:auto;padding:2px 6px}
+.trow{border-bottom:1px dotted #999;padding:4mm 0}
+.chip-v b{font-size:11pt}
+a[href]::after{content:''}
