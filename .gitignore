@@ -1,0 +1,6 @@
+_test.html
+_gal.html
+patch.py
+tweak.py
+*.pyc
+__pycache__/
