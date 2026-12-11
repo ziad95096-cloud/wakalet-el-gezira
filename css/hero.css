@@ -1,0 +1,55 @@
+/* ============================================================
+   وكالة الجزيرة — الهيرو: صورة كبيرة، الأطباق في الأركان، والنص
+   ============================================================ */
+
+.hero{position:relative;padding-block:clamp(18px,3vw,40px) 0}
+.hero-in{display:grid;gap:clamp(26px,4vw,52px);align-items:center;grid-template-columns:1fr}
+.hero-copy{max-width:34rem}
+
+.hero-mark{width:72px;height:72px;margin-bottom:10px}
+.kicker{font-size:var(--fs-12);letter-spacing:.14em;color:var(--accent);margin-bottom:.35em}
+.hero-title{
+  font-family:var(--font-disp);font-weight:700;
+  font-size:clamp(42px,9vw,78px);line-height:1;
+}
+.hero-slogan{
+  font-family:var(--font-disp);font-weight:400;
+  font-size:clamp(19px,3.4vw,26px);color:var(--saffron);margin-top:.35em;
+}
+.hero-lede{margin-top:.9em;color:var(--ink-2);font-size:var(--fs-15);max-width:34ch}
+.hero-facts{margin-top:1.1em;display:grid;gap:.2em;font-size:var(--fs-13);color:var(--ink-3)}
+.hero-facts b{color:var(--ink);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.3em}
+
+.hero-media{position:relative;padding:0 0 26px}
+.hero-shot{
+  position:relative;overflow:hidden;border:1px solid var(--line);
+  background:var(--paper-2);aspect-ratio:4/3;
+}
+.hero-shot img{width:100%;height:100%;object-fit:cover}
+.hero-chip{
+  position:absolute;width:31%;max-width:190px;
+  border:3px solid var(--paper);box-shadow:0 10px 24px rgba(36,26,18,.18);
+  background:var(--paper);
+}
+.hero-chip img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.hero-chip-a{top:-16px;inset-inline-start:-10px;transform:rotate(-3.5deg)}
+.hero-chip-b{bottom:0;inset-inline-end:-8px;transform:rotate(2.5deg)}
+.hero-chip-c{display:none}
+
+.zigzag{
+  margin-top:clamp(26px,4vw,48px);height:12px;
+  background:
+    repeating-linear-gradient(45deg,var(--ink) 0 7px,transparent 7px 14px),
+    repeating-linear-gradient(-45deg,var(--accent) 0 7px,transparent 7px 14px);
+  opacity:.92;
+}
+
+@media(min-width:900px){
+  .hero-in{grid-template-columns:1fr 1.05fr;align-items:center}
+  .hero-copy{order:1}
+  .hero-media{order:2;padding:0 0 34px}
+  .hero-chip{width:26%}
+  .hero-chip-c{display:block;bottom:34%;inset-inline-start:-26px;transform:rotate(-1.5deg)}
+  .hero-mark{width:84px;height:84px}
+}
