@@ -29,6 +29,11 @@ window.WG = window.WG || {};
     listeners.forEach(function (fn) { fn(); });
   }
 
+  /* سقف الكمية من الإعدادات، في مكان واحد بدل ما يتكرر في كل إضافة */
+  function cap(q) {
+    return Math.min(SHOP.maxQty, q);
+  }
+
   function add(pid, optLabel, qty) {
     var product = WG.catalog.find(pid);
     if (!product) return;
@@ -38,8 +43,8 @@ window.WG = window.WG || {};
     if (!opt) opt = product.opts[0];
 
     var line = find(pid, opt.label);
-    if (line) line.qty = Math.min(SHOP.maxQty, line.qty + qty);
-    else lines.push({ pid: pid, name: product.name, opt: opt.label, price: opt.price, qty: Math.min(SHOP.maxQty, qty) });
+    if (line) line.qty = cap(line.qty + qty);
+    else lines.push({ pid: pid, name: product.name, opt: opt.label, price: opt.price, qty: cap(qty) });
 
     notify();
   }
@@ -48,7 +53,7 @@ window.WG = window.WG || {};
     var line = find(pid, opt);
     if (!line) return;
     if (q <= 0) lines = lines.filter(function (l) { return l !== line; });
-    else line.qty = Math.min(SHOP.maxQty, q);
+    else line.qty = cap(q);
     notify();
   }
 
@@ -62,6 +67,7 @@ window.WG = window.WG || {};
     notify();
   }
 
+  /* مفيش حد بينادي qtyOf دلوقتي، qtyOfLine هي اللي شغالة — سايبها عشان السلة ممكن تحتاج إجمالي صنف */
   function qtyOf(pid) {
     return lines.reduce(function (a, l) { return l.pid === pid ? a + l.qty : a; }, 0);
   }
