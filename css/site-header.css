@@ -138,3 +138,8 @@
 }
 
 .site-head.is-stuck{box-shadow:0 8px 22px rgba(36,26,18,.08)}
+
+/* أرقام التليفون كانت 22px، واللمس على الموبايل محتاج 44 */
+@media (max-width:760px){
+  .topbar a,a[href^="tel:"]{min-height:var(--tap);display:inline-flex;align-items:center}
+}
